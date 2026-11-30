@@ -1009,14 +1009,14 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
 .proj-d{font-size:1rem;line-height:1.7;font-weight:300;margin-top:12px}
 #research .smap-cta{margin-top:26px}
 @media(min-width:1000px){
-  #showcase.pg>.wrap{padding-top:22px;padding-bottom:20px;min-height:calc(100vh - var(--nav));display:flex;flex-direction:column}
+  #showcase.pg>.wrap{max-width:none;padding:22px clamp(20px,2.4vw,44px) 20px;min-height:calc(100vh - var(--nav));display:flex;flex-direction:column}
   #showcase.pg .pg-head{margin-bottom:16px;padding-bottom:12px;align-items:center}
   #showcase.pg .gx-wrap{grid-template-columns:200px minmax(0,1fr);gap:30px;flex:1;min-height:0}
   #showcase.pg .gx-cat{padding:8px 0 8px 14px;font-size:.9rem}
   #showcase.pg .gx-btn{width:40px;height:40px}
   #showcase.pg .gx-track{gap:18px;padding-bottom:10px}
   /* whole photo on top, full caption underneath, all inside one screen */
-  #showcase.pg .gx-slide{flex:0 0 100%;display:grid;grid-template-columns:36% minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;height:clamp(380px,calc(100vh - var(--nav) - 156px),900px)}
+  #showcase.pg .gx-slide{flex:0 0 100%;display:grid;grid-template-columns:36% minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;height:max(380px,calc(100vh - var(--nav) - 156px))}
   #showcase.pg .gx-ph{grid-column:1/-1;grid-row:1;aspect-ratio:auto;height:100%}
   #showcase.pg .gx-ph img{object-fit:contain}
   #showcase.pg .gx-top{grid-column:1;grid-row:2;padding:16px 10px 18px 24px}
@@ -1062,6 +1062,8 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
 .gx-ph{position:relative;flex:none;aspect-ratio:3/2;background:#0b0b0b;overflow:hidden}
 .gx-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .gx-ph.contain img{object-fit:contain}
+/* blurred copy of the photo fills the space beside it, so the frame runs edge to edge */
+.gx-ph::before{content:"";position:absolute;inset:-40px;background:var(--bg,none) center/cover no-repeat;filter:blur(30px) brightness(.42) saturate(1.1)}
 .gx-cap{padding:20px 28px 28px}
 .gx-desc{font-size:1rem;line-height:1.75;color:rgba(255,255,255,.78);font-weight:300}
 .gx-desc b{color:#fff;font-weight:600}
@@ -2215,7 +2217,9 @@ function scrollySpy(root,onChange){
         cats=[...root.querySelectorAll('.gx-cat')], count=root.querySelector('.gx-count'),
         btns=[...root.querySelectorAll('.gx-btn')];
   let vis=all, cur=0, lock=0;
-  const paint=()=>{ count.textContent=(cur+1)+' / '+vis.length;
+  const back=s=>{ if(!s||s.dataset.bg) return; const ph=s.querySelector('.gx-ph'), im=ph&&ph.querySelector('img');
+    if(im){ ph.style.setProperty('--bg','url("'+im.getAttribute('src')+'")'); s.dataset.bg=1; } };
+  const paint=()=>{ count.textContent=(cur+1)+' / '+vis.length; back(vis[cur]); back(vis[cur+1]||vis[0]);
     btns[0].disabled=cur===0; btns[1].disabled=cur===vis.length-1; };
   const index=()=>{ let best=0,d=Infinity;
     vis.forEach((s,i)=>{const x=Math.abs(s.offsetLeft-track.offsetLeft-track.scrollLeft); if(x<d){d=x;best=i}});
@@ -2235,20 +2239,19 @@ function scrollySpy(root,onChange){
     lock=0; cur=0; track.scrollTo({left:0,behavior:'instant'}); paint(); restart();
   }));
   btns.forEach(b=>b.addEventListener('click',()=>{ go(cur+(+b.dataset.d)); restart(); }));
-  track.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)} });
+  track.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'){e.preventDefault();go(cur+1);restart()} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1);restart()} });
   let q=false; track.addEventListener('scroll',()=>{ if(q) return; q=true; requestAnimationFrame(()=>{q=false;sync()}); },{passive:true});
   addEventListener('resize',sync); sync();
 
-  // Autoplay: advance every 4 s and loop back to the first card. Pauses while
-  // the pointer is over the gallery, while the tab or section is out of view,
-  // and for visitors who prefer reduced motion.
+  // Autoplay: advance every 7 s and loop back to the first card. Pauses while
+  // the tab or section is out of view and for visitors who prefer reduced
+  // motion; a click or swipe restarts the 7 s so a card is never cut short.
+  // No hover pause: the gallery fills the screen, so the pointer is always on it.
   const wrap=root.querySelector('.gx-wrap')||root;
-  let timer=0, hover=false, inView=false;
-  const tick=()=>{ if(hover||!inView||document.hidden||vis.length<2) return; go(cur>=vis.length-1?0:cur+1); };
+  let timer=0, inView=false;
+  const tick=()=>{ if(!inView||document.hidden||vis.length<2) return; go(cur>=vis.length-1?0:cur+1); };
   function restart(){ clearInterval(timer);
-    if(!matchMedia('(prefers-reduced-motion: reduce)').matches) timer=setInterval(tick,4000); }
-  wrap.addEventListener('mouseenter',()=>{hover=true});
-  wrap.addEventListener('mouseleave',()=>{hover=false});
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches) timer=setInterval(tick,7000); }
   track.addEventListener('touchstart',restart,{passive:true});
   new IntersectionObserver(es=>{inView=es[0].isIntersecting},{threshold:.35}).observe(track);
   restart();
