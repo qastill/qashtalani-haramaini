@@ -1185,10 +1185,14 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
 .smap-embed{position:relative;width:100%;aspect-ratio:16/10;background:#141414}
 .smap-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .smap-embed.yt{aspect-ratio:16/9;background:#000}
-/* Videos · both players side by side. Column ratio 256:81 = (16/9)/(9/16), so the 16:9 and 9:16 players are the same height. */
-.vids{display:grid;grid-template-columns:minmax(0,256fr) minmax(0,81fr);gap:22px;max-width:1240px;margin:0 auto;align-items:start}
+/* Videos · both players side by side. The player widths are 256:81 = (16/9)/(9/16) once the frame padding is taken off, so the 16:9 and 9:16 players are the same height. */
+.vids{--vp:10px;--vg:24px;display:grid;gap:var(--vg);max-width:1240px;margin:0 auto;align-items:start;
+  grid-template-columns:calc((100% - var(--vg) - 4*var(--vp))*256/337 + 2*var(--vp)) calc((100% - var(--vg) - 4*var(--vp))*81/337 + 2*var(--vp))}
 .vid-card{margin:0;min-width:0}
-.vids .smap-frame{max-width:none}
+/* A white mat with a thin gold line, like the cards above, so the players read as part of the page. */
+.vid-frame{padding:calc(var(--vp) - 1px);background:#fff;border:1px solid rgba(138,106,20,.38);border-radius:18px;box-shadow:0 18px 44px rgba(60,45,10,.13);transition:border-color .3s,box-shadow .3s}
+.vid-frame:hover{border-color:#8a6a14;box-shadow:0 22px 54px rgba(60,45,10,.18)}
+.vid-frame .smap-embed{border-radius:10px;overflow:hidden}
 .smap-embed.vk{aspect-ratio:9/16;background:#000}
 .vid-cap{margin-top:16px}
 .vid-cap p{font-size:.92rem;line-height:1.6;font-weight:300;margin-top:8px;color:#333}
@@ -1199,7 +1203,6 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
   .vids{grid-template-columns:minmax(0,1fr);gap:34px}
   .vid-card:last-child{width:100%;max-width:340px;margin:0 auto}
 }
-.smap-url b.yt-ch{color:var(--w70)}
 .smap-cta{display:flex;justify-content:center;margin-top:34px}
 
 /* RACE for 2030 · researcher profile card (mirrors my entry on their team page) */
@@ -1854,11 +1857,7 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
     </div>
     <div class="vids rv" id="vids">
       <figure class="vid-card">
-        <div class="smap-frame">
-          <div class="smap-bar">
-            <div class="smap-dots"><i></i><i></i><i></i></div>
-            <div class="smap-url">youtube.com<b>/watch?v=zYX7dv4YWB8</b> · <b class="yt-ch">The Global Energy Association</b></div>
-          </div>
+        <div class="vid-frame">
           <div class="smap-embed yt">
             <iframe data-src="https://www.youtube-nocookie.com/embed/zYX7dv4YWB8?rel=0&amp;autoplay=1&amp;mute=1&amp;playsinline=1" title="InteRussia в «Глобальной энергии»: встреча с энергетиками из стран АСЕАН — The Global Energy Association" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
@@ -1866,11 +1865,7 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
         <figcaption class="vid-cap"><span class="rw-tag">01 · Global Energy film</span><p>The Global Energy Association&#8217;s film of its meeting with the InteRussia energy specialists from ASEAN countries, with my on-camera interview for Indonesia as Energy Transaction Manager at PLN Indramayu.</p><a class="vid-link" href="https://www.youtube.com/watch?v=zYX7dv4YWB8" target="_blank" rel="noopener">Watch on YouTube <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></figcaption>
       </figure>
       <figure class="vid-card">
-        <div class="smap-frame">
-          <div class="smap-bar">
-            <div class="smap-dots"><i></i><i></i><i></i></div>
-            <div class="smap-url">vk.ru<b>/clip-55815832_456240089</b></div>
-          </div>
+        <div class="vid-frame">
           <div class="smap-embed vk">
             <iframe data-src="https://vk.com/video_ext.php?oid=-55815832&amp;id=456240089&amp;hd=2&amp;autoplay=1" title="InteRussia fellowship video on VK featuring Qashtalani Haramaini" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
