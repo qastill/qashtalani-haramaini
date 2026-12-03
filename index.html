@@ -1013,12 +1013,12 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
 .pg-ttl h2.st{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1}
 .pg-hint{font-size:.86rem;color:var(--w45);font-weight:300}
 .proj{text-align:center;margin:70px auto 26px;max-width:720px}
-.rwork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:1040px;margin:0 auto}
+.rwork{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1240px;margin:0 auto}
 .rw-card{background:#fff;border:1px solid rgba(0,0,0,.1);border-left:3px solid #8a6a14;border-radius:14px;padding:22px 24px}
 .rw-tag{font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:#8a6a14}
 .rw-card h4{font-size:1.12rem;line-height:1.3;font-weight:600;margin-top:10px;color:#161616}
 .rw-card p{font-size:.94rem;line-height:1.65;font-weight:300;margin-top:8px;color:#333}
-@media(max-width:760px){.rwork{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.rwork{grid-template-columns:minmax(0,1fr);max-width:720px}}
 .proj-t{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:300;line-height:1.1}
 .proj-t b{font-weight:600;color:#8a6a14}
 .proj-d{font-size:1rem;line-height:1.7;font-weight:300;margin-top:12px}
@@ -1185,15 +1185,20 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
 .smap-embed{position:relative;width:100%;aspect-ratio:16/10;background:#141414}
 .smap-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .smap-embed.yt{aspect-ratio:16/9;background:#000}
-.smap-embed.shot{aspect-ratio:2/1}
-.smap-embed.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.vid-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
-.vid-tab{display:inline-flex;align-items:center;gap:10px;font:inherit;font-size:.86rem;font-weight:500;color:#3a3a3a;background:transparent;border:1px solid rgba(138,106,20,.45);border-radius:999px;padding:10px 18px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.vid-tab i{font-style:normal;font-size:.7rem;letter-spacing:.1em;color:#8a6a14;font-variant-numeric:tabular-nums}
-.vid-tab:hover{border-color:#8a6a14}
-.vid-tab.on{background:#161616;color:#fff;border-color:#161616}
-.vid-tab.on i{color:var(--lime)}
-.vid-d{max-width:720px;margin:0 auto 26px;text-align:center}
+/* Videos · both players side by side. Column ratio 256:81 = (16/9)/(9/16), so the 16:9 and 9:16 players are the same height. */
+.vids{display:grid;grid-template-columns:minmax(0,256fr) minmax(0,81fr);gap:22px;max-width:1240px;margin:0 auto;align-items:start}
+.vid-card{margin:0;min-width:0}
+.vids .smap-frame{max-width:none}
+.smap-embed.vk{aspect-ratio:9/16;background:#000}
+.vid-cap{margin-top:16px}
+.vid-cap p{font-size:.92rem;line-height:1.6;font-weight:300;margin-top:8px;color:#333}
+.vid-link{display:inline-flex;align-items:center;gap:7px;margin-top:10px;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#8a6a14}
+.vid-link svg{width:12px;height:12px}
+.vid-link:hover{text-decoration:underline}
+@media(max-width:760px){
+  .vids{grid-template-columns:minmax(0,1fr);gap:34px}
+  .vid-card:last-child{width:100%;max-width:340px;margin:0 auto}
+}
 .smap-url b.yt-ch{color:var(--w70)}
 .smap-cta{display:flex;justify-content:center;margin-top:34px}
 
@@ -1834,64 +1839,44 @@ footer .f-note{font-size:.72rem;color:var(--w45)}
     </div>
     <div class="more-row rv"><a href="https://scholar.google.com/citations?user=t8KBxqAAAAAJ&hl=en" target="_blank" rel="noopener" class="btn btn-out">View all papers on Google Scholar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></div>
     <div class="proj rv" id="project-research">
-      <div class="eyebrow c">Research &amp; Policy Work</div>
-      <h3 class="proj-t">Leading studies, <b>writing policy</b></h3>
+      <div class="eyebrow c">Research, Policy &amp; Consulting Work</div>
+      <h3 class="proj-t">Leading studies, <b>writing policy</b>, advising clients</h3>
     </div>
     <div class="rwork rv">
       <div class="rw-card"><span class="rw-tag">Team Leader · IESR · 2026–2027</span><h4>Pre-feasibility studies: diesel-to-renewable transition in NTT</h4><p>Two studies won and led for the Institute for Essential Services Reform under its NTT Net Zero Emission 2050 programme, covering the island grids of Rote Ndao and Sabu Raijua.</p></div>
       <div class="rw-card"><span class="rw-tag">Author · Book chapter &amp; policy brief · 2026–2027</span><h4>Charging the rich? Energy democracy in Indonesia&#8217;s public EV network</h4><p>Book chapter and accompanying policy brief for the Energy Democracy Policy Briefs &amp; Book Chapter Series 2026–2027, on who benefits from where public EV chargers are built.</p></div>
-    </div>
-    <div class="proj rv" id="project-consulting">
-      <div class="eyebrow c">Consulting · Private Sector</div>
-      <h3 class="proj-t">Expert consultant for <b>private-sector clients</b></h3>
-      <p class="proj-d">Companies and investors engage me as an expert when a decision depends on how a power system really works. The most recent case: with <b>PT Arches</b> as the client, I explained the power systems of <b>Bintan and Karimun</b> in the Riau Islands, from capacity and demand to tariffs, reliability and the Batam–Bintan interconnection, using public data from PLN&#8217;s RUPTL 2025–2034.</p>
-    </div>
-    <div class="smap-frame rv">
-      <div class="smap-bar">
-        <div class="smap-dots"><i></i><i></i><i></i></div>
-        <div class="smap-url">Bintan &amp; Karimun power systems · <b>Riau Islands, Indonesia · RUPTL 2025–2034</b></div>
-      </div>
-      <div class="smap-embed shot"><img src="consulting/bintan-karimun-power-systems.jpg" alt="Dashboard: Bintan and Karimun power systems, Riau Islands, Indonesia, RUPTL 2025–2034. Karimun is an isolated system; Bintan is interconnected to Batam." width="1600" height="800" loading="lazy" decoding="async"></div>
-    </div>
-    <div class="rwork rv" style="margin-top:22px">
-      <div class="rw-card"><span class="rw-tag">Karimun · Isolated system</span><h4>4.5 MW of reserve, smaller than one generating unit</h4><p>Dependable capacity is 40.6 MW against a 36.1 MW peak load. One 7 MW coal unit is about 20% of peak, so a single trip means rolling blackouts until the planned 150 kV cable from Sumatra arrives.</p></div>
-      <div class="rw-card"><span class="rw-tag">Bintan · Interconnected to Batam</span><h4>Bintan is as reliable as the Batam system</h4><p>Peak load is an estimated 105 MW with only 30–35 MW of local generation, and the rest arrives through one 150 kV cable corridor. A fault in Batam on 12 October 2026 blacked Bintan out for 15–16 hours.</p></div>
+      <div class="rw-card" id="project-consulting"><span class="rw-tag">Expert consultant · PT Arches · 2026</span><h4>Power systems of Bintan and Karimun, Riau Islands</h4><p>Engaged as an expert for a private-sector client to explain both island systems, from capacity and demand to tariffs, reliability and the Batam–Bintan interconnection, using public data from PLN&#8217;s RUPTL 2025–2034.</p></div>
     </div>
     <div class="proj rv" id="project-video">
       <div class="eyebrow c">Videos · Russia 2026</div>
       <h3 class="proj-t">On camera in <b>Russia</b></h3>
-      <div class="vid-tabs" role="tablist" aria-label="Videos">
-        <button class="vid-tab on" type="button" role="tab" aria-selected="true" data-v="0"><i>01</i>Global Energy film</button>
-        <button class="vid-tab" type="button" role="tab" aria-selected="false" data-v="1"><i>02</i>New video · VK</button>
-      </div>
+      <p class="proj-d">Two videos from the InteRussia fellowship. Both start playing muted; use a player&#8217;s own sound control to listen.</p>
     </div>
     <div class="vids rv" id="vids">
-      <div class="vid-pane" data-v="0">
-        <p class="proj-d vid-d">The Global Energy Association&#8217;s film of its meeting with the InteRussia energy specialists from ASEAN countries — introducing the Association and the Global Energy Prize, with my on-camera interview for Indonesia as Energy Transaction Manager at PLN Indramayu.</p>
+      <figure class="vid-card">
         <div class="smap-frame">
           <div class="smap-bar">
             <div class="smap-dots"><i></i><i></i><i></i></div>
             <div class="smap-url">youtube.com<b>/watch?v=zYX7dv4YWB8</b> · <b class="yt-ch">The Global Energy Association</b></div>
           </div>
           <div class="smap-embed yt">
-            <iframe src="https://www.youtube-nocookie.com/embed/zYX7dv4YWB8?rel=0" data-src="https://www.youtube-nocookie.com/embed/zYX7dv4YWB8?rel=0" title="InteRussia в «Глобальной энергии»: встреча с энергетиками из стран АСЕАН — The Global Energy Association" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe data-src="https://www.youtube-nocookie.com/embed/zYX7dv4YWB8?rel=0&amp;autoplay=1&amp;mute=1&amp;playsinline=1" title="InteRussia в «Глобальной энергии»: встреча с энергетиками из стран АСЕАН — The Global Energy Association" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
         </div>
-        <div class="smap-cta"><a href="https://www.youtube.com/watch?v=zYX7dv4YWB8" target="_blank" rel="noopener" class="btn btn-lime"><span class="lbl">Watch on YouTube</span><span class="arw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span></a></div>
-      </div>
-      <div class="vid-pane" data-v="1" hidden>
-        <p class="proj-d vid-d">The newest video from the InteRussia fellowship in Russia, published on VK on 1 December 2026.</p>
+        <figcaption class="vid-cap"><span class="rw-tag">01 · Global Energy film</span><p>The Global Energy Association&#8217;s film of its meeting with the InteRussia energy specialists from ASEAN countries, with my on-camera interview for Indonesia as Energy Transaction Manager at PLN Indramayu.</p><a class="vid-link" href="https://www.youtube.com/watch?v=zYX7dv4YWB8" target="_blank" rel="noopener">Watch on YouTube <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></figcaption>
+      </figure>
+      <figure class="vid-card">
         <div class="smap-frame">
           <div class="smap-bar">
             <div class="smap-dots"><i></i><i></i><i></i></div>
             <div class="smap-url">vk.ru<b>/clip-55815832_456240089</b></div>
           </div>
-          <div class="smap-embed yt">
-            <iframe data-src="https://vk.com/video_ext.php?oid=-55815832&amp;id=456240089&amp;hd=2" title="InteRussia fellowship video on VK featuring Qashtalani Haramaini" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <div class="smap-embed vk">
+            <iframe data-src="https://vk.com/video_ext.php?oid=-55815832&amp;id=456240089&amp;hd=2&amp;autoplay=1" title="InteRussia fellowship video on VK featuring Qashtalani Haramaini" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
         </div>
-        <div class="smap-cta"><a href="https://vk.ru/clip-55815832_456240089" target="_blank" rel="noopener" class="btn btn-lime"><span class="lbl">Watch on VK</span><span class="arw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span></a></div>
-      </div>
+        <figcaption class="vid-cap"><span class="rw-tag">02 · New video · VK</span><p>The newest video from the InteRussia fellowship in Russia, published on VK on 1 December 2026.</p><a class="vid-link" href="https://vk.ru/clip-55815832_456240089" target="_blank" rel="noopener">Watch on VK <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -2384,16 +2369,16 @@ function scrollySpy(root,onChange){
   restart();
 })();
 
-/* ---- Videos · two slides, one player at a time ---- */
+/* ---- Videos · both players load and autoplay (muted) once the section scrolls into view ---- */
 (function(){
   const box=document.getElementById('vids'); if(!box) return;
-  const tabs=[...document.querySelectorAll('.vid-tab')], panes=[...box.querySelectorAll('.vid-pane')];
-  tabs.forEach(t=>t.addEventListener('click',()=>{ const k=t.dataset.v;
-    tabs.forEach(x=>{const on=x===t; x.classList.toggle('on',on); x.setAttribute('aria-selected',on)});
-    // Load the chosen player; blank the other so its video stops.
-    panes.forEach(p=>{ const on=p.dataset.v===k, f=p.querySelector('iframe'); p.hidden=!on;
-      if(on){ if(f.getAttribute('src')!==f.dataset.src) f.src=f.dataset.src; } else f.removeAttribute('src'); });
-  }));
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const load=()=>box.querySelectorAll('iframe[data-src]').forEach(f=>{ if(f.src) return;
+    // Reduced motion: load the players but leave starting them to the visitor.
+    f.src=still?f.dataset.src.replace(/&autoplay=1/,''):f.dataset.src; });
+  if(!('IntersectionObserver' in window)){ load(); return; }
+  const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){ load(); io.disconnect(); } },{threshold:.2});
+  io.observe(box);
 })();
 
 /* ---- Hero · rotating portraits ---- */
