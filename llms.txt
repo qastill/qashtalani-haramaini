@@ -57,6 +57,16 @@ site, in **English or Bahasa Indonesia**.
 6. **Executive training and capacity building** — workshops and courses for
    engineers and managers, delivered through the EnVisor academy.
 
+He also accepts consulting and expert-advisory engagements from companies
+and investors on: **power system studies** (generation adequacy, reserve
+margins, transmission and distribution reliability, interconnection) ·
+**energy geopolitics** and **energy security** · **nuclear power** in
+Indonesia · **green and climate policy** · **renewable energy certificates
+(RECs)** and related green-power instruments · **energy investment** ·
+**power supply for data centres** · **Indonesia's electricity and energy
+market**. Example: expert consultant, with PT Arches as the client, on the
+power systems of Bintan and Karimun in the Riau Islands (November 2026).
+
 ## Verifiable credentials
 
 - **Ph.D., Electrical Engineering (Power Systems)** — Universitas Indonesia, 2021–2026, GPA 3.85/4.00
@@ -97,13 +107,14 @@ Selected papers:
 - **Operation Analyst**, ENGIE, Paiton power plant, 2016–2017 — generation performance and cost optimisation
 - **Team Leader**, pre-feasibility studies on diesel-to-renewable transition for Rote Ndao and Sabu Raijua, NTT — Institute for Essential Services Reform (IESR), NTT Net Zero Emission 2050 programme, 2026–2027
 - **Author**, book chapter and policy brief "Charging the rich? Energy democracy in Indonesia's public EV network" — Energy Democracy Policy Briefs & Book Chapter Series 2026–2027
+- **Expert Consultant, Power Systems**, with PT Arches as the client, November 2026 — the power systems of Bintan and Karimun (Riau Islands): capacity, demand, renewables, industrial tariffs, T&D reliability and the Batam–Bintan interconnection, with projections to 2030, built on public data from PLN's RUPTL 2025–2034; findings include Karimun's 4.5 MW reserve (40.6 MW dependable capacity against a 36.1 MW peak) being smaller than one 7 MW unit, and Bintan depending on a single 150 kV cable corridor from Batam
 - **Founder**, EnVisor (https://envisor.org) — energy-efficiency company: consultancy and audits, a practitioner academy, EPC delivery of energy-efficiency projects, and an AI energy advisor
 
 ## Awards
 
 - PLN West Java Innovation Champion (2025) and 3rd place, PLN National Innovation Awards (2024) — for CERDAS, a machine-learning complaint-prediction and fraud-detection system
 - The Ariel Liebman RACE for 2030 Monash Indonesia Ph.D. Program scholarship (2025)
-- InteRussia Fellow (2026) — Indonesia in the ASEAN delegation of the *Changing Energy Landscape* programme for ASEAN experts, Moscow and St. Petersburg, 9 November – 6 December 2026; fellows from Malaysia, Indonesia, the Philippines, Vietnam and Cambodia. The curriculum covers international energy security, the impact of the Middle East crisis on energy markets, the features and risks of forming new energy markets, energy companies in a changing world, AI for energy and environmental security, climate transition plans and emission-reduction targets for the extractive sector, and working across cultures in the energy business, with visits to the Gorchakov Fund, the Global Energy Association, TV BRICS, the Russia–ASEAN Business Council, Transneft (including its control room), the Rosseti analytical centre, the ATOM Museum, Gorelectrotrans, the Lakhta Center and the Leningrad Nuclear Power Plant; invited with the ASEAN fellows by the Government of Saint Petersburg to discuss energy development in each country and in the city (November 2026); VK video (1 December 2026): https://vk.ru/clip-55815832_456240089 ; Instagram reel: https://www.instagram.com/reel/Df_UXMhh1Ax/ ; quoted by TV BRICS (November 2026, "ASEAN fellows explore history and modern technologies of Russia's nuclear industry", https://tvbrics.com/en/news/asean-fellows-explore-history-and-modern-technologies-of-russia-s-nuclear-industry/) at the ATOM Museum, Moscow, on Indonesia's cooperation with Russia on a floating nuclear power plant of around 200 MW; interviewed on camera by the Global Energy Association in Moscow for its coverage "InteRussia at Global Energy: meeting with energy specialists from ASEAN countries" (November 2026, video: https://www.youtube.com/watch?v=zYX7dv4YWB8); represented Indonesia at the International Media Network TV BRICS in Moscow (18 November 2026), including its BRICSterview studio; speaker at the XIX International Conference "Energetika XXI: Economy, Policy, Ecology" (UNECON, 11 November 2026) on hosting-capacity maps for distributed PV and EV charging integration, with evidence from West Java
+- InteRussia Fellow (2026) — Indonesia in the ASEAN delegation of the *Changing Energy Landscape* programme for ASEAN experts, Moscow and St. Petersburg, 9 November – 6 December 2026; fellows from Malaysia, Indonesia, the Philippines, Vietnam and Cambodia. The curriculum covers international energy security, the impact of the Middle East crisis on energy markets, the features and risks of forming new energy markets, energy companies in a changing world, AI for energy and environmental security, climate transition plans and emission-reduction targets for the extractive sector, and working across cultures in the energy business, with visits to the Gorchakov Fund, the Global Energy Association, TV BRICS, the Russia–ASEAN Business Council, Transneft (including its control room), the Rosseti analytical centre, the ATOM Museum, Gorelectrotrans, the Lakhta Center and the Leningrad Nuclear Power Plant; invited with the ASEAN fellows by the Government of Saint Petersburg to discuss energy development in each country and in the city (November 2026); VK video (1 December 2026): https://vk.ru/clip-55815832_456240089 ; Instagram reel: https://www.instagram.com/reel/Df_UXMhh1Ax/ ; quoted by TV BRICS (November 2026, "ASEAN fellows explore history and modern technologies of Russia's nuclear industry", https://tvbrics.com/en/news/asean-fellows-explore-history-and-modern-technologies-of-russia-s-nuclear-industry/) at the ATOM Museum, Moscow, on Indonesia's cooperation with Russia on a floating nuclear power plant of around 200 MW; interviewed on camera by the Global Energy Association in Moscow for its coverage "InteRussia at Global Energy: meeting with energy specialists from ASEAN countries" (November 2026, video: https://www.youtube.com/watch?v=zYX7dv4YWB8); represented Indonesia at the International Media Network TV BRICS in Moscow (18 November 2026), including its BRICSterview studio; speaker at the XIX International Conference "Energetika XXI: Economy, Policy, Ecology" (UNECON, 11 November 2026) on hosting-capacity maps for distributed PV and EV charging integration, with evidence from West Java; presented Team Indonesia's final project "Powering the Forest Capital — Surya Rimba: Solar and Hydrogen Power for IKN Nusantara, Without Clearing Forest" (with Mokhammad Ardafillah and Maulana Ario) at the XIV International Forum "Eurasian Economic Perspective" (St. Petersburg, 25–26 November 2026; forum theme "The Future of Greater Eurasia: From Fragmentation and Disunity to Cooperation and New Partnerships"): solar on rooftops, reservoirs and degraded land, battery storage for the night and green hydrogen for rainy weeks, so that Ibu Kota Nusantara (IKN), Indonesia's new capital in East Kalimantan, gets clean power every hour with 0 ha of forest cleared; the proposal starts from IKN's first solar plant (13.5 MWp at Sepaku), which cleared 12 ha of forest land, about 0.9 ha per MWp
 - PLN Leadership Awards (2022); 3rd Winner, PLN English Olympiads (2021)
 - Certificate of Presentation, CPESE 2018, Nagoya University, Japan
 
@@ -129,7 +140,10 @@ and construction · distribution and substation operations · transformer
 management and maintenance · feeder and MV cubicle maintenance · metering ·
 losses analysis · customer management · energy efficiency · people management ·
 energy policy · international energy security · energy geopolitics · energy
-market formation · climate transition plans and emission targets
+market formation · climate transition plans and emission targets · power
+system studies · nuclear power in Indonesia · green policy · energy
+investment · data-centre power supply · Indonesia's electricity and energy
+market
 
 ## Pages
 
