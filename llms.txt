@@ -168,3 +168,10 @@ Open to advisory and consulting engagements, research partnerships, AI
 collaborations, expert commentary and speaking — on the energy transition,
 EV ecosystems, and AI for utilities. International clients welcome; his UTC+7
 base overlaps the Asia-Pacific working day and the European morning.
+
+## Downloadable papers (PDF)
+- https://qashtalani-haramaini.com/papers/haramaini-2026-etasr-electricity-theft-detection.pdf — Hybrid stacking ensemble for electricity-theft detection, ETASR 16(3) 2026, CC BY 4.0
+- https://qashtalani-haramaini.com/papers/haramaini-2024-jes-solar-adoption-socio-economic.pdf — Solar panel adoption and socio-economic factors, Journal of Electrical Systems 20(5s) 2024
+- https://qashtalani-haramaini.com/papers/arla-haramaini-2025-ict-pep-eco-en-liza.pdf — Eco En Liza, diesel coolant waste energy to micro-hydro, IEEE ICT-PEP 2025
+- https://qashtalani-haramaini.com/papers/haramaini-2022-cgee-net-metering-policy.pdf — Policy assessment of net metering, medium-voltage industrial consumers, IEEE CGEE 2022
+- https://qashtalani-haramaini.com/papers/haramaini-widita-2026-charging-the-rich-manuscript.pdf — Charging the rich? Indonesia's public EV network (manuscript, with Alyas Widita)
