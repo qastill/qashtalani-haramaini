@@ -23,7 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--char:#1d1d1d;--card:#292929;--lime:#c9a84c;--w:#fff;--w70:rgba(255,255,255,.72);--w45:rgba(255,255,255,.46);--w14:rgba(255,255,255,.13);--sans:'Jost',sans-serif;--nav:66px;--wrap:900px}
+:root{--char:#1b1a18;--card:#2a2825;--lime:#c9a84c;--w:#fff;--w70:rgba(255,255,255,.78);--w45:rgba(255,255,255,.6);--w14:rgba(255,255,255,.13);--sans:'Jost',sans-serif;--nav:66px;--wrap:900px}
 body{background:var(--char);color:var(--w);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 44px}
@@ -31,15 +31,15 @@ nav{position:sticky;top:0;z-index:100;height:var(--nav);background:rgba(20,20,20
 .nav-in{max-width:1180px;margin:0 auto;padding:0 44px;width:100%;display:flex;align-items:center;justify-content:space-between}
 .brand{font-size:1.06rem;font-weight:500;display:flex;align-items:center;gap:11px}
 .brand .mark{width:28px;height:28px;border-radius:50%;background:var(--lime);color:#111;display:grid;place-items:center;font-weight:700;font-size:.72rem}
-.back{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:600;display:inline-flex;align-items:center;gap:8px}
+.back{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:600;display:inline-flex;align-items:center;gap:8px}
 .back svg{width:14px;height:14px}
 main{padding:70px 0 90px}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.64rem;letter-spacing:.26em;text-transform:uppercase;color:var(--lime);font-weight:500;margin-bottom:22px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:500;margin-bottom:22px}
 .eyebrow::before{content:'';width:28px;height:2px;background:var(--lime)}
 h1{font-weight:300;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05;letter-spacing:-.01em}
 .intro{margin-top:20px;font-size:1.1rem;color:var(--w70);line-height:1.85}
 .note{margin-top:34px;background:var(--card);border:1px solid var(--w14);border-left:3px solid var(--lime);border-radius:12px;padding:22px 24px}
-.note h3{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:700;margin-bottom:10px}
+.note h3{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:700;margin-bottom:10px}
 .note p{font-size:.92rem;color:var(--w70);line-height:1.75}
 .links{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
 .btn{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:15px 24px;border-radius:40px;transition:.2s}
@@ -48,6 +48,17 @@ h1{font-weight:300;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05;letter-sp
 .btn-out{border:1px solid var(--w14);color:var(--w)}.btn-out:hover{border-color:var(--lime);color:var(--lime)}
 footer{border-top:1px solid var(--w14);padding:26px 0;color:var(--w45);font-size:.75rem}
 @media(max-width:600px){.wrap,.nav-in{padding:0 22px}}
+
+/* ---------- design system layer (documented in DESIGN.md) ---------- */
+::selection{background:#c9a84c;color:#111}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid #e6c76a;outline-offset:3px;border-radius:4px}
+body::after{content:'';position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.045;background-size:180px 180px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media(max-width:1100px){.nav-links a[aria-current="true"]::after{display:none}}
+@media print{body::after{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.rv{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
