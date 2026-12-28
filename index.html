@@ -937,7 +937,7 @@ document.getElementById('cform').addEventListener('submit',function(e){
   function gSlide(k){ pos=(k+set.length)%set.length; var d=data(set[pos]), a=im[gFront^=1], b=im[gFront^1];
     a.onload=function(){ a.classList.add('on'); b.classList.remove('on'); }; a.alt=d.alt; b.alt=''; a.src=d.full; if(a.complete) a.onload();
     document.getElementById('s-h').textContent=d.h; document.getElementById('s-m').textContent=d.m; document.getElementById('s-d').textContent=d.d; document.getElementById('s-n').textContent=(pos+1)+' of '+set.length;
-    gBar.classList.remove('go'); void gBar.offsetWidth; gBar.style.animationDuration=Math.min(16,5+d.d.length*.018)+'s'; if(!still||!gPaused) gBar.classList.add('go'); }
+    gBar.classList.remove('go'); void gBar.offsetWidth; gBar.style.animationDuration=Math.min(8,5+d.d.length*.006)+'s'; if(!still||!gPaused) gBar.classList.add('go'); }
   gBar.addEventListener('animationend',function(){ gSlide(pos+1); new Image().src=data(set[(pos+1)%set.length]).full; });
   box.addEventListener('click',function(e){ var a=e.target.dataset.a; if(!a) return; if(a==='p'){ gPaused=!gPaused; pb2.textContent=gPaused?'Play':'Pause'; gOver=false; if(!gPaused&&!gBar.classList.contains('go')) gBar.classList.add('go'); gHold(); } else gSlide(pos+(+a)); });
   var stg=box.querySelector('.stage'), say=box.querySelector('.say');
