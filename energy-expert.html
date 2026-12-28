@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://qashtalani-haramaini.com/qashtalani-haramaini.jpg"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -224,7 +224,7 @@
           "name": "How do you start an engagement or research collaboration?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Contact him via LinkedIn at linkedin.com/in/qashtalani-haramaini, by email at qashtalani.haramaini@pln.co.id or qastill@gmail.com, or by WhatsApp at +62 852-6040-9720. A short scoping conversation is the usual first step."
+            "text": "Contact him via LinkedIn at linkedin.com/in/qashtalani-haramaini, by email at qashtalani.haramaini@envisor.org, or by WhatsApp at +62 852-6040-9720. A short scoping conversation is the usual first step."
           }
         }
       ]
@@ -236,16 +236,16 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --paper:#f6f5f1;      /* warm ivory ground */
-  --paper2:#fbfaf7;     /* raised surface */
+  --paper:#f9ffd7;      /* warm ivory ground */
+  --paper2:#fdffee;     /* raised surface */
   --ink:#16170f;        /* near-black text */
   --ink70:#4e5045;      /* muted body */
-  --ink45:#8a8c81;      /* labels */
+  --ink45:#5d6149;      /* labels */
   --rule:rgba(22,23,15,.13);
   --rule2:rgba(22,23,15,.07);
-  --lime:#c9a84c;
-  --olive:#7a5c10;      /* readable accent on light */
-  --sans:'Jost',sans-serif;
+  --lime:#cb8642;
+  --olive:#7c430c;      /* readable accent on light */
+  --sans:'Montserrat',system-ui,sans-serif;
   --nav:70px;--wrap:1080px;
 }
 html{scroll-behavior:smooth;scroll-padding-top:var(--nav)}
@@ -255,7 +255,7 @@ img{max-width:100%;display:block}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 48px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:100;height:var(--nav);background:rgba(246,245,241,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule2)}
+nav{position:sticky;top:0;z-index:100;height:var(--nav);background:rgba(249,255,215,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule2)}
 .nav-in{height:100%;max-width:var(--wrap);margin:0 auto;padding:0 48px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:flex;align-items:center;gap:11px;font-size:.95rem;font-weight:400;letter-spacing:.01em}
 .brand .mark{width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-weight:500;font-size:.68rem;letter-spacing:.02em}
@@ -371,18 +371,18 @@ section:first-of-type{border-top:none}
 /* contact */
 #contact{background:var(--ink);color:var(--paper);border-top:none}
 #contact h2{color:var(--paper)}
-#contact .label{color:rgba(246,245,241,.5)}
+#contact .label{color:rgba(249,255,215,.5)}
 #contact .label .no{color:var(--lime)}
-#contact p{color:rgba(246,245,241,.72)}
-.ct{border-top:1px solid rgba(246,245,241,.16);margin-top:8px}
-.ct a{display:grid;grid-template-columns:200px 1fr auto;gap:36px;padding:22px 0;border-bottom:1px solid rgba(246,245,241,.09);align-items:center;transition:.2s}
+#contact p{color:rgba(249,255,215,.72)}
+.ct{border-top:1px solid rgba(249,255,215,.16);margin-top:8px}
+.ct a{display:grid;grid-template-columns:200px 1fr auto;gap:36px;padding:22px 0;border-bottom:1px solid rgba(249,255,215,.09);align-items:center;transition:.2s}
 .ct a:hover{padding-left:10px}
-.ct .k{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,245,241,.5)}
+.ct .k{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(249,255,215,.5)}
 .ct .v{font-size:1.02rem;color:var(--paper);font-weight:300;word-break:break-word}
 .ct .go{color:var(--lime);font-size:.9rem}
 @media(max-width:820px){.ct a{grid-template-columns:1fr auto;gap:6px}.ct .k{grid-column:1/-1}}
-footer{background:var(--ink);color:rgba(246,245,241,.45);font-size:.8rem;padding:0 0 40px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;padding-top:32px;border-top:1px solid rgba(246,245,241,.12)}
+footer{background:var(--ink);color:rgba(249,255,215,.45);font-size:.8rem;padding:0 0 40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;padding-top:32px;border-top:1px solid rgba(249,255,215,.12)}
 
 /* ---------- compact mobile ---------- */
 @media(max-width:620px){
@@ -463,11 +463,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
 }
 
 /* ---------- design system layer (documented in DESIGN.md) ---------- */
-::selection{background:#c9a84c;color:#111}
+::selection{background:#cb8642;color:#111}
 h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
-a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid #7a5c10;outline-offset:3px;border-radius:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid #7c430c;outline-offset:3px;border-radius:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.rv{opacity:1!important;transform:none!important}}
+
+/* ---------- Editorial type: light serif display over Montserrat text ---------- */
+h1,h2{font-family:'Newsreader',Georgia,serif;font-weight:300;letter-spacing:-.045em;line-height:1;text-wrap:balance}
+h1 b,h2 b{font-weight:inherit}
+body{font-weight:400}
 </style>
 </head>
 <body>
@@ -476,7 +481,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
   <div class="nav-in">
     <a href="index.html" class="brand"><span class="mark">QH</span>Dr. Qashtalani Haramaini</a>
     <div class="nav-r">
-      <a href="index.html" class="home">Full profile</a>
+      <a href="profile.html" class="home">Full profile</a>
       <span class="lang">
         <a href="energy-expert.html" hreflang="en" aria-current="page">EN</a>
         <a href="ahli-energi.html" hreflang="id" lang="id">ID</a>
@@ -689,7 +694,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
       </details>
       <details class="faq-item">
         <summary><h3>How do you start an engagement or research collaboration?</h3></summary>
-        <p>Contact him via <a href="https://www.linkedin.com/in/qashtalani-haramaini" target="_blank" rel="noopener">LinkedIn</a>, by <a href="mailto:qastill@gmail.com">email</a>, or on <a href="https://wa.me/6285260409720" target="_blank" rel="noopener">WhatsApp</a>. A short scoping conversation is the usual first step — bring the problem, not a brief.</p>
+        <p>Contact him via <a href="https://www.linkedin.com/in/qashtalani-haramaini" target="_blank" rel="noopener">LinkedIn</a>, by <a href="mailto:qashtalani.haramaini@envisor.org">email</a>, or on <a href="https://wa.me/6285260409720" target="_blank" rel="noopener">WhatsApp</a>. A short scoping conversation is the usual first step — bring the problem, not a brief.</p>
       </details>
     </div>
   </div>
@@ -706,11 +711,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
   <div class="wrap">
     <div class="ct">
       <a href="https://www.linkedin.com/in/qashtalani-haramaini" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">qashtalani-haramaini</span><span class="go">↗</span></a>
-      <a href="mailto:qastill@gmail.com"><span class="k">Email · Personal</span><span class="v">qastill@gmail.com</span><span class="go">↗</span></a>
-      <a href="mailto:qashtalani.haramaini@pln.co.id"><span class="k">Email · Professional</span><span class="v">qashtalani.haramaini@pln.co.id</span><span class="go">↗</span></a>
+      <a href="mailto:qashtalani.haramaini@envisor.org"><span class="k">Email</span><span class="v">qashtalani.haramaini@envisor.org</span><span class="go">↗</span></a>
       <a href="https://wa.me/6285260409720" target="_blank" rel="noopener"><span class="k">WhatsApp</span><span class="v">+62 852-6040-9720</span><span class="go">↗</span></a>
       <a href="https://scholar.google.com/citations?user=t8KBxqAAAAAJ&amp;hl=en" target="_blank" rel="noopener"><span class="k">Google Scholar</span><span class="v">61 citations · h-index 4</span><span class="go">↗</span></a>
-      <a href="index.html"><span class="k">Full profile</span><span class="v">Publications, projects &amp; career</span><span class="go">→</span></a>
+      <a href="profile.html"><span class="k">Full profile</span><span class="v">Publications, projects &amp; career</span><span class="go">→</span></a>
       <a href="ahli-energi.html" hreflang="id" lang="id"><span class="k">Bahasa Indonesia</span><span class="v">Baca halaman ini dalam Bahasa Indonesia</span><span class="go">→</span></a>
     </div>
   </div>

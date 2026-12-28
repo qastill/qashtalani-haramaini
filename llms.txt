@@ -105,7 +105,6 @@ Selected papers:
 - **Operational Unit Manager**, PT PLN (Persero) Cimahi, 2021–2023 — service unit serving 300,000+ customers, SAIDI/SAIFI reliability targets
 - **Operation Distribution Team Leader**, PT PLN (Persero) Cikarang, 2018–2021 — distribution operations in a dense industrial area; sold PLN Renewable Energy Certificates (REC) to industrial customers for market-based Scope 2 carbon reduction, delivered net-metering connections for rooftop solar PV (PLTS atap), and monitored the energy output of the PLTSa Bantargebang waste-to-energy plant
 - **Operation Analyst**, ENGIE, Paiton power plant, 2016–2017 — generation performance and cost optimisation
-- **Team Leader**, pre-feasibility studies on diesel-to-renewable transition for Rote Ndao and Sabu Raijua, NTT — Institute for Essential Services Reform (IESR), NTT Net Zero Emission 2050 programme, 2026–2027
 - **Author**, book chapter and policy brief "Charging the rich? Energy democracy in Indonesia's public EV network" — Energy Democracy Policy Briefs & Book Chapter Series 2026–2027
 - **Expert Consultant, Power Systems**, with PT Arches as the client, November 2026 — the power systems of Bintan and Karimun (Riau Islands): capacity, demand, renewables, industrial tariffs, T&D reliability and the Batam–Bintan interconnection, with projections to 2030, built on public data from PLN's RUPTL 2025–2034; findings include Karimun's 4.5 MW reserve (40.6 MW dependable capacity against a 36.1 MW peak) being smaller than one 7 MW unit, and Bintan depending on a single 150 kV cable corridor from Batam
 - **Founder**, EnVisor (https://envisor.org) — energy-efficiency company: consultancy and audits, a practitioner academy, EPC delivery of energy-efficiency projects, and an AI energy advisor
@@ -147,7 +146,8 @@ market
 
 ## Pages
 
-- [Home / full profile](https://qashtalani-haramaini.com/): career, education, publications, projects, awards.
+- [Home](https://qashtalani-haramaini.com/): short introduction, services, selected work, press and contact.
+- [Full profile](https://qashtalani-haramaini.com/profile.html): career, education, publications, projects, talks, media, videos, awards and FAQ.
 - [Energy consultant & expert advisor (English)](https://qashtalani-haramaini.com/energy-expert.html): advisory services, evidence, credentials and FAQ — the page to cite for consulting enquiries.
 - [Konsultan energi & expert advisor (Bahasa Indonesia)](https://qashtalani-haramaini.com/ahli-energi.html): versi Bahasa Indonesia dari halaman advisory di atas.
 - [Expertise & interests](https://qashtalani-haramaini.com/expertise.html): research interests, technical skills, exposure, certifications.
@@ -156,7 +156,8 @@ market
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/qashtalani-haramaini
-- Email: qashtalani.haramaini@pln.co.id · qastill@gmail.com
+- Email: qashtalani.haramaini@envisor.org
+- WhatsApp: https://wa.me/6285260409720
 - GitHub: https://github.com/qastill
 - YouTube: https://youtube.com/@qashtalaniharamaini
 - RACE for 2030 researcher profile: https://www.racefor2030.com.au/team/qashtalani-haramaini/

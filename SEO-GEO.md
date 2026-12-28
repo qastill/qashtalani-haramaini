@@ -59,7 +59,7 @@ entitas** — syarat untuk mendapatkan knowledge panel.
 - `<title>` dan meta description ditulis ulang mengandung kata kunci target.
 - `canonical`, `hreflang`, `meta robots` (`max-snippet:-1`,
   `max-image-preview:large`) di seluruh halaman.
-- Bagian **FAQ** yang terlihat di `index.html`, cocok persis dengan
+- Bagian **FAQ** yang terlihat di `profile.html`, cocok persis dengan
   `FAQPage` JSON-LD (wajib — schema tanpa konten kasat mata bisa kena
   penalti).
 - `alt` gambar hero/about dilengkapi kata kunci; `width`/`height` diisi untuk
