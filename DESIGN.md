@@ -22,9 +22,10 @@ On `profile.html` the paper cards keep their publisher colours. They carry infor
 
 ## Layout
 
-- The home page is a stack of bands: hero photo, story with career, photo strip,
-  services, work, papers, press, photos, contact, footer. Longer detail sits behind a
-  click (services, extra papers, photo descriptions) or on `profile.html`.
+- The home page is a stack of bands: hero photo, story with logos, career
+  and education, photo strip, services, work, EnVisor projects, knowledge, papers, press,
+  abroad, photos, ideas, questions, contact, footer. Longer detail sits behind a click
+  (`.acc` lists, extra papers, photo grid) or on `profile.html`.
 - Two columns: heading on the left, text on the right. One column below 760px.
 - Buttons are pills. Photos on bands get the warm brown wash in `.band`.
 
@@ -35,7 +36,8 @@ On `profile.html` the paper cards keep their publisher colours. They carry infor
 - Every photo has a caption: what it shows, where, when. The full description opens on click.
 - Gallery copies are in `home/g/` (960px wide WebP). The dialog loads the original file.
 - To add a photo, copy a `<figure>` in `#photos`, set `data-c`, `--r`, `data-full` and
-  `data-d`, and update the number in "Show all 58 photos".
+  `data-d`. The slideshow and the category buttons read the same figures.
+- EnVisor project pictures in `home/e/` are stock footage. Keep the note that says so.
 
 ## Motion
 
@@ -43,13 +45,18 @@ On `profile.html` the paper cards keep their publisher colours. They carry infor
   15% to 77% bars grow, and the photo strip drifts.
 - A script adds the `anim` class only when the visitor allows motion. Without it, all
   content is visible and nothing moves.
-- The photo strip stops on hover, on focus and with its Pause button. Keep all three.
+- The photo strip and the slideshow stop on hover, on focus and with their Pause button.
+  Keep all three. With reduced motion the slideshow waits for Play.
 
 ## Rules
 
 - Press items quote real coverage and link to it. Do not write testimonials.
 - Figures on the home page must also appear on `profile.html`.
-- The contact form opens the visitor's email app. It does not store anything.
+- EnVisor projects come from `projects.js` and `experts.js` on envisor.org. Each one names
+  the expert and the organisation they worked with. The founder's own studies come first.
+- Career order: newest first, with Founder of EnVisor last.
+- One public email on every page: qashtalani.haramaini@envisor.org.
+- The contact form opens WhatsApp or the visitor's email app. It does not store anything.
 - Old one-page links such as `/#research` are sent to `profile.html` by a script on
   the home page. Keep it.
 

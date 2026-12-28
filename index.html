@@ -101,7 +101,7 @@
         "Energy Transaction Manager",
         "Power Systems Researcher"
       ],
-      "email": "mailto:qashtalani.haramaini@pln.co.id",
+      "email": "mailto:qashtalani.haramaini@envisor.org",
       "telephone": "+62-852-6040-9720",
       "gender": "Male",
       "nationality": {
@@ -410,13 +410,26 @@ figure figcaption{font-size:.9rem;line-height:1.4;margin-top:12px}
 figcaption b{display:block;font-weight:600}
 .hero .ph{position:absolute;right:var(--gut);bottom:22px;margin:0;font-size:.86rem;max-width:none;text-align:right;text-shadow:0 1px 8px #000}
 
-.cv{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(36px,5vw,84px);margin-top:clamp(56px,7vw,110px)}
+.me{max-width:340px;margin-top:clamp(28px,3vw,48px)}
+.me img{width:100%;height:auto}
+.logos{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(10px,1.2vw,18px);margin-top:26px;list-style:none}
+.logos span,.lg{display:grid;place-items:center;background:#fff;border:1px solid rgba(2,4,6,.14)}
+.logos span{aspect-ratio:4/3;padding:12%}
+.logos img,.lg img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;min-height:0}
+.logos li{font-size:.86rem;line-height:1.35;display:grid;gap:10px;align-content:start}
+.org{margin-top:clamp(56px,6vw,96px)}
+.cv{margin-top:clamp(56px,6vw,96px)}
 .cv h3{margin-bottom:20px}
 .cv ol{list-style:none;position:relative}
 .cv ol::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--ink)}
-.cv li{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:4px 20px;padding:16px 0;border-bottom:1px solid rgba(2,4,6,.22);font-size:1rem}
-.cv li>span{font-variant-numeric:tabular-nums}
-.cv b{display:block;font-weight:700}
+.cv li{display:grid;grid-template-columns:84px minmax(0,.62fr) minmax(0,1fr);gap:8px clamp(18px,2.6vw,40px);padding:24px 0;border-bottom:1px solid rgba(2,4,6,.22);font-size:1rem;align-items:start}
+.lg{width:84px;height:64px;padding:7px}
+.cv li .lg{display:grid;margin:0}
+.lg b{font-size:.86rem!important;line-height:1.2!important;text-align:center}
+.cv b{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.cv li span{display:block;font-variant-numeric:tabular-nums;margin-top:4px}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,4vw,64px)}
+.edu li{grid-template-columns:84px minmax(0,1fr)}
 
 .film{background:var(--black);position:relative;padding:clamp(28px,3vw,44px) 0 clamp(20px,2vw,28px)}
 .film-t{display:flex;gap:clamp(14px,1.6vw,24px);overflow-x:auto;scrollbar-width:none;padding-inline:var(--gut)}
@@ -426,18 +439,25 @@ figcaption b{display:block;font-weight:600}
 .film-b{display:flex;justify-content:flex-end;padding:14px var(--gut) 0}
 .txt{background:none;border:0;color:inherit;font:600 .95rem/1 var(--sans);padding:12px 0;cursor:pointer;text-decoration:underline;text-underline-offset:.3em}
 
-.svc details{border-top:1px solid rgba(249,255,215,.34)}
-.svc details:last-of-type{border-bottom:1px solid rgba(249,255,215,.34)}
-.svc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:18px 0}
-.svc summary::-webkit-details-marker{display:none}
-.svc summary::after{content:"+";font-size:1.5rem;line-height:1;transition:transform .3s}
-.svc details[open] summary::after{transform:rotate(45deg)}
-.svc summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
-.svc details p{max-width:36em;padding-bottom:12px}
-.svc details p:last-child{padding-bottom:24px}
-.svc details{interpolate-size:allow-keywords}
-.svc details::details-content{height:0;overflow:clip;transition:height .35s ease,content-visibility .35s allow-discrete}
-.svc details[open]::details-content{height:auto}
+.acc details{border-top:1px solid color-mix(in srgb,currentColor 34%,transparent)}
+.acc details:last-of-type{border-bottom:1px solid color-mix(in srgb,currentColor 34%,transparent)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:18px 0}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";font-size:1.5rem;line-height:1;transition:transform .3s}
+.acc details[open] summary::after{transform:rotate(45deg)}
+.acc summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+.acc details p{max-width:36em;padding-bottom:12px}
+.acc details p:last-child{padding-bottom:24px}
+.acc details{interpolate-size:allow-keywords}
+.acc details::details-content{height:0;overflow:clip;transition:height .35s ease,content-visibility .35s allow-discrete}
+.acc details[open]::details-content{height:auto}
+.acc ul{padding:0 0 24px 1.1em;display:grid;gap:6px}
+.acc details p a,.acc details li a{text-underline-offset:.22em}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.pill.line-b{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.pill.line-b:hover{background:var(--cream);color:var(--ink)}
+.wa{background:var(--orange);color:var(--ink);position:fixed;right:18px;bottom:18px;z-index:5;min-height:48px;padding:12px 22px;box-shadow:0 0 0 1.5px var(--ink);transition:opacity .3s,visibility .3s,background-color .2s}
+.wa.off{opacity:0;visibility:hidden}
 .svc-go{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:clamp(28px,3vw,48px)}
 
 .work{background:var(--orange);color:var(--ink)}
@@ -454,13 +474,37 @@ figcaption b{display:block;font-weight:600}
 .chart div:last-child i{width:77%;background:var(--orange)}
 .chart b{float:right;font-variant-numeric:tabular-nums}
 
+.env .top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(30px,3.4vw,56px)}
+.env h2+p,.env .int{max-width:44em;margin-top:22px}
+.env .int+.int{margin-top:14px}
+.env h3.sh{margin:clamp(56px,6vw,96px) 0 26px;font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,3vw,3rem);letter-spacing:-.035em;line-height:1.05}
+.env article img{width:100%;height:auto}
+.env article{font-size:1rem}
+.env article h3{font-size:1.16rem;margin:4px 0 8px}
+.env .m{margin-top:16px;font-size:.92rem}
+.env article ul{padding:12px 0 0 1.1em;display:grid;gap:6px}
+.env article small{display:block;font-size:.88rem;margin-top:10px;color:#f0b27a}
+.env .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(34px,3.4vw,56px) clamp(20px,2vw,32px);margin-top:32px}
+.env article[hidden]{display:none}
+.env .elogo{width:clamp(170px,16vw,250px);height:auto;margin-bottom:28px}
+.env .foot{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:44px}
+.env .cats{margin:0}.env .cats button{color:var(--cream);border-color:var(--cream)}
+.env .cats button[aria-pressed=true]{background:var(--cream);color:var(--ink)}
+.env .cats button:not([aria-pressed=true]):hover{background:rgba(249,255,215,.14)}
+.ideas{background:var(--orange);color:var(--ink)}
+.ideas .work-g small{font-size:.88rem}
+.ideas :focus-visible{outline-color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:10px 34px;margin:26px 0 0;list-style:none}
+.res .two>div>ul.stats{border:0}
+.res .stats li{display:block;padding:0;border:0}
+.stats b{font-family:var(--serif);font-weight:300;font-size:2.7rem;line-height:1;letter-spacing:-.04em;display:block}
 .res{background:var(--cream);color:var(--ink)}
 .res ul{list-style:none}
 .res .two>div>ul{border-top:1px solid var(--ink)}
 .res li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid rgba(2,4,6,.22);font-size:1rem}
 .res li a{font-weight:600;text-decoration-thickness:1px;text-underline-offset:.22em}
 .res li span{display:block;font-size:.92rem;margin-top:4px}
-.res summary{cursor:pointer;font-weight:600;padding:20px 0;text-decoration:underline;text-underline-offset:.3em}
+.res details:not([name])>summary{cursor:pointer;font-weight:600;padding:20px 0;text-decoration:underline;text-underline-offset:.3em}
 
 .press-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,80px) clamp(40px,4vw,64px);margin-top:clamp(56px,7vw,110px)}
 .press-g img{width:100%;height:auto}
@@ -474,14 +518,30 @@ figcaption b{display:block;font-weight:600}
 .cats button:hover{background:rgba(2,4,6,.08)}
 .cats button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
 /* Justified rows: each photo takes width in proportion to its shape, so nothing is cropped. */
-.jg{--h:300px;display:flex;flex-wrap:wrap;gap:30px 22px}
+.jg{--h:300px;margin-top:40px;display:flex;flex-wrap:wrap;gap:30px 22px}
 .jg::after{content:"";flex:1000000 1 0}
 .jg figure{flex:calc(var(--r)*100) 1 calc(var(--r)*var(--h));max-width:calc(var(--r)*var(--h)*1.7)}
 .jg figure[hidden]{display:none}
+.show{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);background:var(--black);color:var(--cream);margin-top:clamp(28px,3vw,48px)}
+.stage{position:relative;aspect-ratio:3/2;min-width:0;overflow:hidden;background:#0a0c0e}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .9s}
+.stage img.on{opacity:1}
+.say{display:flex;flex-direction:column;padding:clamp(20px,2vw,32px);height:0;min-height:100%;overflow:hidden}
+#s-d{flex:1 1 0;min-height:0;overflow:auto}
+.say h3{margin-bottom:8px}
+.say p{font-size:.96rem}.say p+p{margin-top:12px}
+.ctl{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;margin-top:auto;padding-top:14px;font-size:.95rem;font-variant-numeric:tabular-nums}
+.bar{grid-column:1/-1;height:4px;background:#2a2d30}
+.bar i{display:block;height:100%;background:var(--orange);transform:scaleX(0);transform-origin:left}
+.bar i.go{animation:fill linear forwards}
+.show.hold .bar i{animation-play-state:paused}
+@keyframes fill{to{transform:none}}
+.show[hidden],.jg[hidden]{display:none}
+.show :focus-visible{outline-color:var(--orange)}
 .jg button{display:block;width:100%;border:0;padding:0;background:#e4eabf;cursor:zoom-in;overflow:hidden}
 .jg img{width:100%;height:auto;aspect-ratio:var(--r);object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .jg button:hover img{transform:scale(.975)}
-.pics .all{margin-top:44px}
+.pics .all{margin-top:4px}
 .pics .pill{background:var(--ink);color:var(--cream)}
 .pics .pill:hover{background:var(--orange);color:var(--ink)}
 .pics :focus-visible,.res :focus-visible,.story :focus-visible{outline-color:#7c430c}
@@ -496,6 +556,13 @@ dialog::backdrop{background:rgba(2,4,6,.86)}
 .contact>img{object-position:50% 60%}
 .contact::after{background:rgba(14,9,5,.74)}
 .contact .two{align-items:start}
+.vid{position:relative;display:block}
+.vid::after{content:"Play video";position:absolute;left:16px;top:16px;background:var(--cream);color:var(--ink);font:700 .95rem/1 var(--sans);padding:13px 20px;border-radius:999px}
+.vid:hover::after{background:var(--orange)}
+.vf{display:block;width:100%;aspect-ratio:1.68;border:0}
+form .btns .pill{flex:1 1 190px;width:auto;padding-inline:18px}
+form .pill.line-b{background:transparent}
+.contact .lead+.btns{margin-top:28px}
 .contact .lead{max-width:23em;margin-top:clamp(20px,2.4vw,36px)}
 form{background:var(--cream);color:var(--ink);border-radius:18px;padding:clamp(24px,2.6vw,40px);display:grid;gap:20px;font-size:1rem}
 label{display:grid;gap:8px;font-weight:500}
@@ -510,7 +577,14 @@ footer a{text-decoration:none}
 footer a:hover{text-decoration:underline;text-underline-offset:.3em}
 
 @media(max-width:1000px){
-  .cv{grid-template-columns:minmax(0,1fr)}
+  .logos{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cv li{grid-template-columns:84px minmax(0,1fr)}
+  .cv li>div:last-child{grid-column:2}
+  .show{grid-template-columns:minmax(0,1fr)}
+  .say{height:430px;min-height:0}
+  .env .grid,.env .top3{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(var(--gut)*-1);padding:0 var(--gut) 14px}
+  .env .grid article,.env .top3 article{flex:0 0 min(78vw,340px);scroll-snap-align:center}
+  .env article[hidden]{display:none}
   .lb{grid-template-columns:minmax(0,1fr)}
   .lb img{height:auto;max-height:54dvh}
 }
@@ -523,7 +597,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
   .top div{gap:0 18px}
   .top div+div{flex:none}
 }
-@media(max-width:760px){.jg{--h:190px;gap:26px 14px}.jg figure{max-width:none}.cv li{grid-template-columns:minmax(0,1fr)}.hero .ph{left:var(--gut);right:auto;bottom:20px;max-width:none;text-align:left}.hero .in{padding-bottom:76px}.film-b{justify-content:flex-start}}
+@media(max-width:760px){.jg{--h:190px;gap:26px 14px}.jg figure{max-width:none}.vid::after{font-size:.82rem;padding:9px 14px;left:10px;top:10px}.edu{grid-template-columns:minmax(0,1fr)}.cv li,.edu li{grid-template-columns:64px minmax(0,1fr)}.lg{width:64px;height:52px;padding:6px}.cv li>div:last-child{grid-column:1/-1}.edu li>div:last-child{grid-column:2}.ctl{margin-top:16px}.hero .ph{left:var(--gut);right:auto;bottom:20px;max-width:none;text-align:left}.hero .in{padding-bottom:76px}.film-b{justify-content:flex-start}}
 
 /* Motion. The .anim class is set by script only when the visitor allows motion, so content never depends on it. */
 .anim .w{display:inline-block;clip-path:inset(-15% -20% -22% -20%)}
@@ -543,7 +617,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
 .anim .in-v .chart i{transform:none}
 .anim dialog[open]{animation:pop .35s cubic-bezier(.16,.84,.3,1)}
 @keyframes pop{from{opacity:0;transform:scale(.96)}}
-@media print{.anim *{clip-path:none!important;transform:none!important;opacity:1!important}}
+@media print{.wa{display:none}.anim *{clip-path:none!important;transform:none!important;opacity:1!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::details-content{transition:none!important;animation:none!important}}
 </style>
 <script>if(window.IntersectionObserver&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
@@ -554,7 +628,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
 <header class="band hero">
   <img src="home/hero-tv-brics.webp" alt="Dr. Qashtalani Haramaini seated at the conference table at TV BRICS in Moscow, November 2026" width="1600" height="1421" fetchpriority="high">
   <nav class="top" aria-label="Main">
-    <div><a href="#services">Services</a><a href="#work">Work</a><a href="#press">Press</a><a href="#photos">Photos</a><a href="#contact">Contact</a><a href="profile.html">Full profile</a></div>
+    <div><a href="#story">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#papers">Papers</a><a href="#photos">Photos</a><a href="#contact">Contact</a><a href="profile.html">Full profile</a></div>
     <div><a href="index.html" hreflang="en" aria-current="page">EN</a><a href="ahli-energi.html" hreflang="id" lang="id">ID</a></div>
   </nav>
   <div class="in">
@@ -562,7 +636,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
       <h1>Hi, I&#8217;m Dr. Qashtalani Haramaini.</h1>
       <p>Energy consultant and power system advisor, with more than ten years inside Indonesia&#8217;s electricity sector.</p>
     </div>
-    <div><a class="pill" href="#services">Explore my services</a></div>
+    <div class="btns"><a class="pill" href="#services">Explore my services</a><a class="pill line-b" href="https://wa.me/6285260409720?text=Hello%20Dr.%20Qashtalani%2C%20I%20found%20your%20website%20and%20would%20like%20to%20talk%20about%20" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
   </div>
   <p class="ph">At TV BRICS, Moscow, 18 November 2026</p>
 </header>
@@ -571,31 +645,27 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
 <section class="story" id="story">
   <div class="in">
     <div class="two">
-      <h2>My story</h2>
+      <div><h2>My story</h2>
+        <figure class="me rv"><img src="home/portrait.webp" alt="Portrait of Dr. Qashtalani Haramaini" width="799" height="799" fetchpriority="low" decoding="async"><figcaption>Dr. Qashtalani Haramaini, S.T., M.T.</figcaption></figure></div>
       <div>
-        <p>I started at the Paiton power plant with ENGIE, then moved to PT PLN, where I have run distribution operations in Cikarang, a service unit for more than 300,000 customers in Cimahi, and now energy transactions in Indramayu.</p>
-        <p>I hold a Ph.D. in power systems from Universitas Indonesia and am working on a second at Monash University, on Indonesia&#8217;s electric vehicle ecosystem. I also founded <a href="https://envisor.org" target="_blank" rel="noopener">EnVisor</a>, an energy-efficiency company.</p>
+        <p>I have spent more than ten years in Indonesia&#8217;s electricity sector, working on power distribution from end to end: planning and construction, substation operations, transformers and feeders, metering, customers and losses. Much of that time has gone into leading the field teams who keep the network running.</p>
+        <p>I have seen the sector from both sides, first at ENGIE and then at the state utility, PT PLN. At PLN I worked hands-on with the tools that turn clean electricity into verifiable carbon results. I sold renewable energy certificates to industrial customers, connected rooftop solar through net metering, and monitored energy from the Bantargebang waste-to-energy plant.</p>
+        <p>I hold a Ph.D. in power systems from Universitas Indonesia and am working on a second at Monash University, under the RACE for 2030 programme, on Indonesia&#8217;s electric vehicle ecosystem. I also founded <a href="https://envisor.org" target="_blank" rel="noopener">EnVisor</a>, an energy-efficiency company that offers consultancy and audits, training, project delivery and an AI energy advisor.</p>
+        <p>What excites me is the energy transition: smart grids, distributed solar, demand-side management, dynamic tariffs and AI for utilities. I am looking for challenges in advising on it, and I enjoy meeting the researchers, engineers and founders who are building Indonesia&#8217;s clean-energy future.</p>
       </div>
     </div>
     <p class="line">Building intelligence for Indonesia&#8217;s electrical grid.</p>
+    <div class="org">
+      <h3>Where I have worked and studied</h3>
+      <ul class="logos"><li><span><img src="home/logo/pln.webp" alt="" width="151" height="220" loading="lazy" decoding="async"></span>PT PLN (Persero)</li><li><span><img src="home/logo/engie.webp" alt="" width="360" height="128" loading="lazy" decoding="async"></span>ENGIE</li><li><span><img src="home/logo/envisor.webp" alt="" width="360" height="136" loading="lazy" decoding="async"></span>EnVisor</li><li><span><img src="home/logo/ui.webp" alt="" width="159" height="220" loading="lazy" decoding="async"></span>Universitas Indonesia</li><li><span><img src="home/logo/monash.webp" alt="" width="360" height="106" loading="lazy" decoding="async"></span>Monash University</li><li><span><img src="home/logo/race2030.webp" alt="" width="299" height="220" loading="lazy" decoding="async"></span>RACE for 2030</li><li><span><img src="home/logo/australia-awards.webp" alt="" width="342" height="220" loading="lazy" decoding="async"></span>Australia Awards, Griffith University</li><li><span><img src="home/logo/ieee.webp" alt="" width="360" height="202" loading="lazy" decoding="async"></span>IEEE, Professional Member</li></ul>
+    </div>
     <div class="cv">
-      <div><h3>Career</h3>
-      <ol>
-        <li><span>2026 to 2027</span><div><b>Team Leader, Pre-Feasibility Studies</b>IESR. Moving the island grids of Rote Ndao and Sabu Raijua from diesel to renewables.</div></li>
-        <li><span>2026</span><div><b>Expert Consultant, Power Systems</b>PT Arches. The power systems of Bintan and Karimun, Riau Islands.</div></li>
-        <li><span>2026 to now</span><div><b>Founder</b>EnVisor. Energy audits, training, project delivery and an AI energy advisor.</div></li>
-        <li><span>2023 to now</span><div><b>Energy Transaction Manager</b>PT PLN, Indramayu. Metering integrity, field inspection and fraud detection.</div></li>
-        <li><span>2021 to 2023</span><div><b>Operational Unit Manager</b>PT PLN, Cimahi. Electricity service for more than 300,000 customers.</div></li>
-        <li><span>2018 to 2021</span><div><b>Operation Distribution Team Leader</b>PT PLN, Cikarang. Distribution in a dense industrial area.</div></li>
-        <li><span>2016 to 2017</span><div><b>Operation Analyst</b>ENGIE, Paiton Power Plant. Generation performance, efficiency and cost.</div></li>
-      </ol></div>
-      <div><h3>Education</h3>
-      <ol>
-        <li><span>Ongoing</span><div><b>Ph.D., Urban Design</b>Monash University, RACE for 2030.</div></li>
-        <li><span>2021 to 2026</span><div><b>Ph.D., Electrical Engineering</b>Universitas Indonesia. Power systems, GPA 3.85.</div></li>
-        <li><span>2018 to 2020</span><div><b>M.Eng., Electrical Engineering</b>Universitas Indonesia. GPA 3.76.</div></li>
-        <li><span>2012 to 2016</span><div><b>B.Eng., Electrical Engineering</b>Universitas Indonesia. GPA 3.48.</div></li>
-      </ol></div>
+      <h3>Career</h3>
+      <ol><li><span class="lg"><b>PT Arches</b></span><div><b>Expert Consultant, Power Systems</b>PT Arches (client), Riau Islands<span>2026</span></div><div>I explained the power systems of Bintan and Karimun to a private investor: capacity, demand, renewables, industrial tariffs, reliability and the Batam to Bintan interconnection, with projections to 2030. The work uses public data from PLN&#8217;s RUPTL 2025 to 2034, and was delivered as a one-screen dashboard with a 100-question investor Q&amp;A.</div></li><li><span class="lg"><img src="home/logo/pln.webp" alt="" width="151" height="220" loading="lazy" decoding="async"></span><div><b>Energy Transaction Manager</b>PT PLN (Persero), Indramayu<span>2023 to now</span></div><div>I protect the network&#8217;s revenue: metering integrity, field inspection and action against illegal use. I built the machine-learning system that tells inspectors where to look first. It raised the detection hit rate from about 15% to about 77%.</div></li><li><span class="lg"><img src="home/logo/pln.webp" alt="" width="151" height="220" loading="lazy" decoding="async"></span><div><b>Operational Unit Manager</b>PT PLN (Persero), Cimahi<span>2021 to 2023</span></div><div>I ran a service unit with more than 300,000 customers. I was responsible for distribution operations, service quality and fast complaint handling, and worked with local government and communities to meet our reliability targets.</div></li><li><span class="lg"><img src="home/logo/pln.webp" alt="" width="151" height="220" loading="lazy" decoding="async"></span><div><b>Operation Distribution Team Leader</b>PT PLN (Persero), Cikarang<span>2018 to 2021</span></div><div>I led distribution operations in a dense industrial area: preventive maintenance, fault response and network switching. I also sold renewable energy certificates to industrial customers, delivered net-metering connections for rooftop solar, and monitored the Bantargebang waste-to-energy plant.</div></li><li><span class="lg"><img src="home/logo/engie.webp" alt="" width="360" height="128" loading="lazy" decoding="async"></span><div><b>Operation Analyst</b>ENGIE, Paiton Power Plant<span>2016 to 2017</span></div><div>I analysed how the Paiton plant performed across operations, maintenance and procurement, and looked for gains in efficiency, reliability and cost. It was my first experience of private, large-scale power generation.</div></li><li><span class="lg"><img src="home/logo/envisor.webp" alt="" width="360" height="136" loading="lazy" decoding="async"></span><div><b>Founder</b>EnVisor, <a href="https://envisor.org" target="_blank" rel="noopener">envisor.org</a><span>2026 to now</span></div><div>EnVisor is an energy-efficiency company with four lines of work: energy audits and advice for homes, businesses and industry; an academy for practitioners; engineering and construction of efficiency projects; and an AI energy advisor that reads appliances from a photo and estimates the monthly bill.</div></li></ol>
+    </div>
+    <div class="cv">
+      <h3>Education</h3>
+      <ol class="edu"><li><span class="lg"><img src="home/logo/monash.webp" alt="" width="360" height="106" loading="lazy" decoding="async"></span><div><b>Ph.D., Urban Design</b>Monash University, under RACE for 2030<span>Ongoing</span><p style="margin-top:8px">Researching what charging infrastructure, tariffs and city form must become for electric vehicles to grow in Indonesia. <a href="https://www.racefor2030.com.au/team/qashtalani-haramaini/" target="_blank" rel="noopener">Researcher profile</a>.</p></div></li><li><span class="lg"><img src="home/logo/ui.webp" alt="" width="159" height="220" loading="lazy" decoding="async"></span><div><b>Ph.D., Electrical Engineering</b>Universitas Indonesia<span>2021 to 2026</span><p style="margin-top:8px">Power systems, GPA 3.85 of 4.00. Machine learning for electricity-theft detection, and asset mapping from satellite data.</p></div></li><li><span class="lg"><img src="home/logo/ui.webp" alt="" width="159" height="220" loading="lazy" decoding="async"></span><div><b>M.Eng., Electrical Engineering</b>Universitas Indonesia<span>2018 to 2020</span><p style="margin-top:8px">Power systems and machine learning, GPA 3.76 of 4.00. Supervised by Prof. Iwa Garniwa.</p></div></li><li><span class="lg"><img src="home/logo/ui.webp" alt="" width="159" height="220" loading="lazy" decoding="async"></span><div><b>B.Eng., Electrical Engineering</b>Universitas Indonesia<span>2012 to 2016</span><p style="margin-top:8px">Power systems, electrical machines and distribution networks. GPA 3.48 of 4.00.</p></div></li></ol>
     </div>
   </div>
 </section>
@@ -608,7 +678,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
 <section id="services">
   <div class="in two">
     <h2>What I can do for you</h2>
-    <div class="svc">
+    <div class="acc">
       <details name="svc" open><summary><h3>Energy transition strategy and policy</h3></summary><p>Net metering, distributed solar, tariff reform and demand-side management: what a regulator or system operator should change first, and what it is worth.</p><p>Behind it: an IEEE net-metering assessment, Time-of-Use tariff modelling, and renewable energy certificate sales at PLN Cikarang.</p></details>
       <details name="svc"><summary><h3>EV charging infrastructure</h3></summary><p>Where charging should go, how tariffs shape charging behaviour, and what the load does to a distribution network.</p><p>Behind it: doctoral research at Monash University under RACE for 2030, and the GeoCharge site model for West Java.</p></details>
       <details name="svc"><summary><h3>AI and data analytics for utilities</h3></summary><p>Machine learning that changes what field crews do the next morning: loss and theft detection, load forecasting, complaint prediction and asset mapping.</p><p>Behind it: the PLN fraud-detection system, CERDAS complaint prediction and an IEEE load-forecasting study.</p></details>
@@ -625,17 +695,46 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
     <h2>A few things I&#8217;m proud of</h2>
     <p class="sub">Field results, a public map and a plan for a new capital.</p>
     <div class="work-g">
-      <article><figure class="rv"><div class="chart" role="img" aria-label="Inspection hit rate rose from about 15 percent to about 77 percent"><div>Before <b>15%</b><i></i></div><div>With machine learning <b data-n="77">77%</b><i></i></div></div><figcaption>Share of PLN field inspections that found a violation, approximate</figcaption></figure><h3>Found electricity theft with machine learning</h3><p>Raised the hit rate of PLN field inspections from about 15% to about 77%, and recovered lost revenue.</p><a class="pill dark" href="papers/haramaini-2026-etasr-electricity-theft-detection.pdf">Read the paper</a></article>
-      <article><figure class="rv"><img src="home/g/geocharge-cover.webp" alt="GeoCharge — Esri Indonesia Fellowship 2026" width="960" height="544" fetchpriority="low" decoding="async"><figcaption>GeoCharge story map, Esri Indonesia Fellowship 2026</figcaption></figure><h3>Mapped West Java&#8217;s next EV charging stations</h3><p>GeoCharge recommends 244 sites. Of these, 150 are beyond a 10-minute drive from any operating station.</p><a class="pill dark" href="https://storymaps.arcgis.com/stories/ac01da24257946b2bc8f2ed94c90306c" target="_blank" rel="noopener">Open the map</a></article>
-      <article><figure class="rv"><img src="home/g/eurasian-forum-surya-rimba-cover.webp" alt="Powering the Forest Capital — Surya Rimba for IKN" width="960" height="540" fetchpriority="low" decoding="async"><figcaption>Surya Rimba, presented in St. Petersburg, November 2026</figcaption></figure><h3>Planned clean power for Nusantara</h3><p>Team Indonesia&#8217;s Surya Rimba proposal: solar and hydrogen for the new capital with no forest cleared.</p><a class="pill dark" href="profile.html#showcase">View the project</a></article>
+      <article><figure class="rv"><div class="chart" role="img" aria-label="Inspection hit rate rose from about 15 percent to about 77 percent"><div>Before <b>15%</b><i></i></div><div>With machine learning <b data-n="77">77%</b><i></i></div></div><figcaption>Share of PLN field inspections that found a violation, approximate</figcaption></figure><h3>Found electricity theft with machine learning</h3><p>PLN inspectors used to find a problem in about 15% of the customers they checked. My model ranks where theft is most likely, so teams visit the strongest cases first. The hit rate rose to about 77%, and the lost revenue came back. The method was field-tested in West Java and published in 2026.</p><a class="pill dark" href="papers/haramaini-2026-etasr-electricity-theft-detection.pdf">Read the paper</a></article>
+      <article><figure class="rv"><img src="home/g/geocharge-cover.webp" alt="GeoCharge — Esri Indonesia Fellowship 2026" width="960" height="544" fetchpriority="low" decoding="async"><figcaption>GeoCharge story map, Esri Indonesia Fellowship 2026</figcaption></figure><h3>Mapped West Java&#8217;s next EV charging stations</h3><p>Charging records show where stations already are, not where people need them. GeoCharge uses 101,020 sessions from 636 units, plus population and places of interest, to rank 244 new sites. Of these, 150 are beyond a 10-minute drive from any operating station.</p><a class="pill dark" href="https://storymaps.arcgis.com/stories/ac01da24257946b2bc8f2ed94c90306c" target="_blank" rel="noopener">Open the map</a></article>
+      <article><figure class="rv"><img src="home/g/eurasian-forum-surya-rimba-cover.webp" alt="Powering the Forest Capital — Surya Rimba for IKN" width="960" height="540" fetchpriority="low" decoding="async"><figcaption>Surya Rimba, presented in St. Petersburg, November 2026</figcaption></figure><h3>Planned clean power for Nusantara</h3><p>The capital&#8217;s first solar plant cleared 12 hectares of forest land. Our team&#8217;s Surya Rimba proposal puts solar on roofs, reservoirs and degraded land, with batteries for the night and hydrogen for rainy weeks. It clears no forest.</p><a class="pill dark" href="profile.html#showcase">View the project</a></article>
     </div>
   </div>
 </section>
 
-<section class="res" id="papers">
+<section class="env" id="envisor">
+  <div class="in">
+    <img class="elogo" src="home/logo/envisor-white.svg" alt="EnVisor Consulting" width="250" height="95" loading="lazy">
+    <h2>Projects at EnVisor</h2>
+    <p class="int">I founded EnVisor to put Indonesia&#8217;s energy specialists within reach of the people who need them. Between them, its experts have worked on 101 projects, from island microgrids to national transmission plans.</p>
+    <h3 class="sh">Studies I lead</h3>
+    <div class="top3"><article><img src="home/e/village.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Sabu Raijua, East Nusa Tenggara, 2026 to 2027 (ongoing)</p><h3>Diesel-to-Renewables Pre-Feasibility Study, Sabu Raijua</h3><p>Can solar and batteries take over from diesel on Sabu? The study starts with demand and sites, and ends with a business model.</p><ul><li>Baseline of the island power system and electricity demand projections</li><li>Solar resource and site screening, with solar PV and battery configuration options</li><li>Grid integration, economic, financial and business-model analysis</li><li>Stakeholder consultation, recommendations and an implementation roadmap</li></ul></article><article><img src="home/e/island.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Rote Ndao, East Nusa Tenggara, 2026 to 2027 (ongoing)</p><h3>Diesel-to-Renewables Pre-Feasibility Study, Rote Ndao</h3><p>The same question for the Rote and Ndao island grids, with a roadmap for moving away from diesel.</p><ul><li>Baseline and demand projections for the Rote and Ndao island power systems</li><li>Solar resource and site screening, with solar PV and battery configuration options</li><li>Grid integration, economic, financial and business-model analysis</li><li>Stakeholder consultation, recommendations and an implementation roadmap</li></ul></article><article><img src="home/e/port.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Indonesia, 2026</p><h3>HDV Operational Behaviour Survey and National Truck Depot &amp; Substation Mapping</h3><p>How heavy trucks really operate, and which substations could power the depots when freight goes electric.</p><ul><li>Survey of how heavy-duty trucks operate in practice, across several freight use cases</li><li>National mapping of truck depots against the grid substations that could supply them</li><li>Assessment of depot charging needs and grid readiness for truck electrification</li></ul></article></div>
+    <h3 class="sh">From our experts&#8217; portfolios</h3>
+    <p class="int" style="margin:-12px 0 26px">Work the experts have done across their careers. Each project names the expert and the organisation they worked with. Pictures in this section are illustrative stock footage from Pexels, not project sites.</p>
+    <div class="cats" role="group" aria-label="Filter EnVisor projects"><button type="button" data-g="0" aria-pressed="true">Solar</button><button type="button" data-g="1" aria-pressed="false">Wind, water and heat</button><button type="button" data-g="2" aria-pressed="false">Grid and storage</button><button type="button" data-g="3" aria-pressed="false">Transformers and metering</button><button type="button" data-g="4" aria-pressed="false">Energy efficiency</button><button type="button" data-g="5" aria-pressed="false">Policy and strategy</button></div>
+    <div class="grid" id="egrid"><article data-g="0"><img src="home/e/floating.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Lampung, 2026</p><h3>Floating PV 425 MWp</h3><p>Plant sizing, design and yield simulation for a large floating solar plant in Lampung.</p><small>Chaizar Ali Fachrudien, Akuo Energy Indonesia</small></article><article data-g="0"><img src="home/e/solar.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">East Java, 2026</p><h3>Ground-Mounted PV 65 MWp</h3><p>Design and yield simulation for a ground-mounted solar plant, with engineering support through to EPC selection.</p><small>Chaizar Ali Fachrudien, Akuo Energy Indonesia</small></article><article data-g="0"><img src="home/e/rooftop.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Banten, 2022</p><h3>Rooftop PV 1 MWp</h3><p>Design and yield simulation for a megawatt-scale rooftop system at a commercial and industrial site, with tender support.</p><small>Chaizar Ali Fachrudien, Akuo Energy Indonesia</small></article><article data-g="0"><img src="home/e/install.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Indonesia, 2024 to 2026</p><h3>100 GW Solar PV (PLTS) Integration Roadmap</h3><p>Support for PLN’s roadmap to bring 100 GW of solar power into the Indonesian grid.</p><small>M. Elyan Andaswara, PT PLN (Persero)</small></article><article data-g="1"><img src="home/e/wind.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">West Sulawesi, 2025</p><h3>Wind Farm 60 MW + BESS 13 MWh</h3><p>Grid interconnection study, electrical design and tender support for a wind farm with battery storage.</p><small>Chaizar Ali Fachrudien, Akuo Energy Indonesia</small></article><article data-g="1"><img src="home/e/dam.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">South Sulawesi system (Sulbagsel), 2024 to 2026</p><h3>Sulbagsel Hydropower Plant (PLTA) 1,400 MW, Feasibility Study Evaluation</h3><p>Review of the feasibility study for a 1,400 MW hydropower plant: how it would run in the power system, and whether it makes financial sense.</p><small>Daryl Haris Antoni, PT PLN (Persero)</small></article><article data-g="1"><img src="home/e/geothermal.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Kotamobagu, North Sulawesi, 2024 to 2026</p><h3>Kotamobagu Geothermal Power Plant (PLTP) 80 MW, Feasibility Study Evaluation</h3><p>Review of the feasibility study for an 80 MW geothermal plant, covering both operation and finance.</p><small>Daryl Haris Antoni, PT PLN (Persero)</small></article><article data-g="1"><img src="home/e/palm.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">North Sulawesi system (Sulbagut), 2024 to 2026</p><h3>Sulbagut Biomass Power Plant (PLTBm) 50 MW, Feasibility Study Evaluation</h3><p>Review of the feasibility study for a 50 MW biomass plant, covering both operation and finance.</p><small>Daryl Haris Antoni, PT PLN (Persero)</small></article><article data-g="2"><img src="home/e/towers.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Sumatra, Java &amp; Batam, 2024 to 2026</p><h3>Sumatra-Java and Sumatra-Batam HVDC Interconnections</h3><p>Planning and financing materials for high-voltage links between Sumatra, Java and Batam.</p><small>M. Elyan Andaswara, PT PLN (Persero)</small></article><article data-g="2"><img src="home/e/grid.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Kalimantan, 2024 to 2026</p><h3>Kalimantan 500 kV Backbone (ADB-financed)</h3><p>Feasibility, structuring and technical gap analysis for a 500 kV transmission backbone in Kalimantan.</p><small>M. Elyan Andaswara, PT PLN (Persero)</small></article><article data-g="2"><img src="home/e/smelter.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">South Sulawesi, 2025</p><h3>Power System Modelling for Nickel Smelter Load in Southern Sulawesi</h3><p>How large smelters and variable renewables affect grid stability, and which equipment can keep it steady.</p><small>Daryl Haris Antoni, PT PLN (Persero) × Institut Teknologi Bandung</small></article><article data-g="2"><img src="home/e/battery.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">East Java, 2024</p><h3>Hybrid PV 85 MWp + BESS 350 MWh</h3><p>Sizing, design and yield simulation for a solar plant with large-scale battery storage, plus support through the EPC tender.</p><small>Chaizar Ali Fachrudien, Akuo Energy Indonesia</small></article><article data-g="2"><img src="home/e/homes.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Perth, Western Australia, Australia, 2024</p><h3>Project Encore Virtual Power Plant</h3><p>Solar PV, batteries and major appliances run together as one virtual power plant, within limits set by simulating the network.</p><small>M. Elyan Andaswara, Western Power</small></article><article data-g="2"><img src="home/e/pylon.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Banyumas, Central Java, 2020</p><h3>Outage Management System</h3><p>A command centre with automatic dispatch for outages on the distribution network.</p><small>M. Elyan Andaswara, PT PLN (Persero)</small></article><article data-g="3"><img src="home/e/crew.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Indonesia, Malaysia, Australia &amp; Taiwan, 2019 to 2024</p><h3>MR OLTC Field Service, Multi-Country Territory</h3><p>Inspection, repair and retrofit of on-load tap changers, the moving part that keeps transformer voltage steady.</p><small>M. Rizky Maulanda, PT Reinhausen Indonesia (Maschinenfabrik Reinhausen Group)</small></article><article data-g="3"><img src="home/e/bushing.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Indonesia, 2017 to 2019</p><h3>Power Transformer FAT &amp; SAT Testing</h3><p>High-voltage testing of power transformers, from factory acceptance to site acceptance, with the customer watching.</p><small>M. Rizky Maulanda, PT Sintra Sinarindo Elektrik (Sintra Power)</small></article><article data-g="3"><img src="home/e/town.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">PLN distribution network, PLN</p><h3>MAGNETO, Electricity-Theft Detection Ranking</h3><p>A ranking system that shows inspection teams where electricity theft is most likely, so the strongest cases are checked first.</p><small>Dino Arla, PLN</small></article><article data-g="4"><img src="home/e/panel.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Cambodia, 2024 to 2025</p><h3>Investment Grade Audits of Agro-Processors</h3><p>On-site measurements and financial analysis that show agro-processors which energy savings are worth the investment.</p><small>Pet Panhavisal, CAPRED</small></article><article data-g="4"><img src="home/e/sewing.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Cambodia, 2026</p><h3>Circular Economy in the Garment Value Chain</h3><p>Energy, materials, water and waste assessed in 10 garment factories, with action plans for each.</p><small>Pet Panhavisal, UNIDO (PAGE Initiative)</small></article><article data-g="4"><img src="home/e/water.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Cambodia, 2025 to 2026</p><h3>Water Audits of Garment Factories</h3><p>Water use and wastewater treatment benchmarked in five garment factories, with recycling opportunities identified.</p><small>Pet Panhavisal, WWF Cambodia</small></article><article data-g="4"><img src="home/e/logs.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Cambodia, 2024 to 2025</p><h3>Sustainable Biomass for the Garment Industry</h3><p>How garment factories can source wood fuel responsibly, from plantation supply to boiler compatibility.</p><small>Pet Panhavisal, GIZ</small></article><article data-g="5"><img src="home/e/jakarta.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Jakarta, 2024</p><h3>Low-Emission Growth Policy &amp; Incentives, Ministry of Finance</h3><p>Policy and incentive advice for low-emission growth in Indonesia’s energy and infrastructure sectors.</p><small>Mokhammad Ardafillah, Tetra Tech</small></article><article data-g="5"><img src="home/e/cebu.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Philippines, 2019 to 2025</p><h3>Electricity Market Design &amp; EPIRA Implementation Studies</h3><p>Policy studies on the spot, capacity, derivatives and retail electricity markets of the Philippines.</p><small>Dan Kenard Abriol, Department of Energy, Philippines</small></article><article data-g="5"><img src="home/e/tanks.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Indonesia, 2024 to 2025</p><h3>Downstream Business Value Chain Study</h3><p>Analysis of value-chain integration and market position across Pertamina’s downstream business.</p><small>Yohan B. H. Gultom, PT Pertamina (Persero)</small></article><article data-g="5"><img src="home/e/rice.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><p class="m">Indonesia, 2023 to 2026</p><h3>Integrated Policy Review, Food Systems, Energy &amp; Rural Development</h3><p>Research leadership for a UN-funded review that connects food systems, energy and rural development.</p><small>Ario Maulana, Food and Agriculture Organization (FAO)</small></article></div>
+    <div class="foot"><a class="pill" href="https://envisor.org/portfolio.html" target="_blank" rel="noopener">See all 101 projects</a><a class="more" href="https://envisor.org" target="_blank" rel="noopener">Visit envisor.org</a></div>
+  </div>
+</section>
+
+<section class="res" id="know">
   <div class="in two">
-    <h2>What I&#8217;ve published</h2>
-    <div><ul><li><span>2026</span><div><a href="papers/haramaini-2026-etasr-electricity-theft-detection.pdf">A hybrid stacking-ensemble model with multidimensional features for electricity-theft detection: field validation in West Java</a><span>Engineering, Technology &amp; Applied Science Research 16(3), 36778–36789 (PDF)</span></div></li><li><span>2026</span><div><a href="papers/haramaini-2026-yes-cbam-captive-generation-manuscript.pdf">Captive generation and the verification-incentive inversion: spatially differentiated grid emission factors and CBAM exposure of Indonesia’s export industry</a><span>2nd International Young Environmental Scientists (YES) Conference 2026, National Library of Indonesia, Jakarta, 8 Dec 2026 (PDF)</span></div></li><li><span>2025</span><div><a href="papers/arla-haramaini-2025-ict-pep-eco-en-liza.pdf">Eco En Liza — utilizing diesel-engine coolant waste energy as a source of electricity for micro-hydro power plants</a><span>2025 Intl. Conf. on Technology &amp; Policy in Energy &amp; Electric Power, IEEE (PDF)</span></div></li><li><span>2024</span><div><a href="papers/haramaini-2024-jes-solar-adoption-socio-economic.pdf">Exploring the relationship between solar-panel adoption and socio-economic factors: urban households in developing countries</a><span>Journal of Electrical Systems 20(5s), 2737–2754 (PDF)</span></div></li></ul><details><summary>Show 7 more papers</summary><ul><li><span>2024</span><div><a href="https://ieeexplore.ieee.org/document/10732892" target="_blank" rel="noopener">Anti-Theft Power Smart Metering System</a><span>2024 Intl. Conf. on Technology &amp; Policy in Energy &amp; Electric Power, IEEE, Bali</span></div></li><li><span>2022</span><div><a href="https://ieeexplore.ieee.org/document/9976521" target="_blank" rel="noopener">Comparison of medium-term load-forecasting methods (splitted linear regression &amp; artificial neural networks) in tropical regions</a><span>2022 3rd Intl. Conf. on Clean &amp; Green Energy Engineering, IEEE, Istanbul</span></div></li><li><span>2022</span><div><a href="papers/haramaini-2022-cgee-net-metering-policy.pdf">Policy assessment of net metering: medium-voltage industrial consumers in Indonesia</a><span>2022 3rd Intl. Conf. on Clean &amp; Green Energy Engineering, IEEE, Istanbul (PDF)</span></div></li><li><span>2020</span><div><a href="https://scholar.google.com/citations?user=t8KBxqAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Electricity dynamic-tariff scenario for medium-voltage industrial customers to reduce production cost and peak load</a><span>AIP Conference Proceedings 2255(1), 020042</span></div></li><li><span>2019</span><div><a href="https://scholar.google.com/citations?user=t8KBxqAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Determination of optimal PV locations and capacity in radial distribution system to reduce power losses</a><span>Energy Procedia 156, 384–390, Elsevier</span></div></li><li><span>2019</span><div><a href="https://doi.org/10.1016/j.egypro.2018.11.115" target="_blank" rel="noopener">Economic analysis of PV distributed-generation investment based on optimum capacity for power-loss reduction</a><span>Energy Procedia 156, 122–127, Elsevier</span></div></li><li><span>2019</span><div><a href="https://doi.org/10.1016/j.egypro.2018.11.108" target="_blank" rel="noopener">Sensitivity analysis of financial parameters in varying PV penetrations at the optimum location of a feeder</a><span>Energy Procedia 156, 95–99, Elsevier</span></div></li></ul></details><p style="margin-top:24px"><a class="more" href="https://scholar.google.com/citations?user=t8KBxqAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a></p></div>
+    <h2>What I know well</h2>
+    <div class="acc"><details name="know" open><summary><h3>Power Distribution, End to End</h3></summary><p>Since 2018 I have worked across the whole of PLN&#8217;s distribution business. On the planning and construction side, that means forecasting load growth, sizing network extensions and new connections, and overseeing the build so that new capacity arrives where demand is actually appearing.</p><p>On the operations side, I have run distribution and distribution-substation operations in one of Indonesia&#8217;s densest industrial areas: network switching, fault response and preventive maintenance of feeders, MV cubicles (switchgear) and distribution transformers, with transformer loading managed to avoid overloads and keep SAIDI/SAIFI low. As an Operational Unit Manager in Cimahi I was responsible for service to more than 300,000 customers: service quality, complaint resolution and customer management.</p><p>Today, as Energy Transaction Manager, I own metering integrity and losses analysis, technical and non-technical, including a machine-learning system that lifted the inspection hit rate from about 15% to about 77%. Throughout, the job has been as much about people as networks: leading field, metering, inspection and customer-service teams, and working with local government and communities. Energy efficiency ties it together, from loss reduction on the grid to efficiency advice for customers through EnVisor.</p></details>
+<details name="know"><summary><h3>Energy Policy, Security &amp; Geopolitics</h3></summary><p>I look at the grid from above as well as from inside: how national policy, international energy security and geopolitics decide what gets built, at what price and for whom. My research has assessed net-metering policy for medium-voltage industrial consumers, modelled Time-of-Use tariffs for the Java–Madura–Bali system, and studied the socio-economic drivers of rooftop-solar adoption.</p><p>In 2026 I joined the InteRussia Fellowship for ASEAN experts in Moscow and St. Petersburg. Its curriculum covers international energy security, the impact of the Middle East crisis on energy markets, the formation and risks of new energy markets, AI for energy and environmental security, climate transition plans and emission-reduction targets, nuclear energy, and Russia–ASEAN energy cooperation, alongside visits to operators such as Transneft, Rosseti and the Leningrad Nuclear Power Plant.</p></details>
+<details name="know"><summary><h3>Carbon Accounting, CBAM &amp; Trade</h3></summary><p>Since the EU&#8217;s Carbon Border Adjustment Mechanism entered its definitive regime in 2026, the carbon intensity of a factory&#8217;s electricity has become a question of export competitiveness. I build georeferenced inventories of generating units and substations, estimate zonal grid emission factors with Monte Carlo uncertainty, and separate the public grid from industrial captive generation, the coal fleet inside nickel and aluminium parks that national accounting does not see.</p><p>My paper on captive generation and CBAM exposure, presented at the 2nd International Young Environmental Scientists (YES) Conference 2026 in Jakarta, shows that in Indonesia&#8217;s spatially uneven power system the default-value option rewards the highest-intensity producers, and argues for zone-resolved, MRV-grade emission factors.</p></details>
+<details name="know"><summary><h3>Renewables &amp; Carbon</h3></summary><p>At PLN Cikarang I sold Renewable Energy Certificates (REC) to industrial customers, giving them traceable renewable-electricity claims to lower their market-based Scope 2 emissions; delivered net-metering connections for customers&#8217; rooftop solar (PLTS atap); and monitored the energy output of the PLTSa Bantargebang waste-to-energy plant.</p><p>The research behind it covers where to site distributed PV on a feeder to cut losses, when that PV pays off, and why Indonesia&#8217;s static 1:0.65 net-metering export ratio penalises industrial prosumers. My 2023 Australia Awards course in Waste-to-Energy at Griffith University added the waste-to-power side of the transition.</p></details>
+<details name="know"><summary><h3>Power Systems</h3></summary><p>Modelling and analysing distribution networks for planning and operations: load-flow and network studies in ETAP, medium-term load forecasting (benchmarking split linear regression against neural networks for tropical grids, IEEE 2022), and reliability analysis against SAIDI/SAIFI targets.</p><p>I work with meter data from AMR and AMI systems to understand load behaviour, detect anomalies and design demand-side measures such as Time-of-Use tariffs.</p></details>
+<details name="know"><summary><h3>Data, AI &amp; Software</h3></summary><p>Building machine-learning systems end to end, from feature engineering to deployment, for detection, ranking and forecasting: Python and scikit-learn, gradient-boosting models such as LightGBM and CatBoost (including a stacking ensemble for electricity-theft detection validated in the field in West Java), and computer vision with YOLOv8 and MediaPipe.</p><p>I build AI agents with the Claude API and LangGraph, and ship the tools operators actually use as web apps on Next.js and Vercel and as Telegram bots.</p></details>
+</div>
+  </div>
+</section>
+
+<section class="res" id="papers">
+  <div class="in two" style="padding-top:0">
+    <div><h2>What I&#8217;ve published</h2>
+      <ul class="stats"><li><b>61</b>citations</li><li><b>4</b>h-index</li><li><b>3</b>i10-index</li></ul></div>
+    <div><ul><li><span>2026</span><div><a href="papers/haramaini-2026-etasr-electricity-theft-detection.pdf">A hybrid stacking-ensemble model with multidimensional features for electricity-theft detection: field validation in West Java</a><span>Engineering, Technology &amp; Applied Science Research 16(3), 36778–36789 (PDF)</span><p>My doctoral work: a field-validated ML model catching electricity theft on non-smart grids, ready to deploy at PLN today.</p></div></li><li><span>2026</span><div><a href="papers/haramaini-2026-yes-cbam-captive-generation-manuscript.pdf">Captive generation and the verification-incentive inversion: spatially differentiated grid emission factors and CBAM exposure of Indonesia’s export industry</a><span>2nd International Young Environmental Scientists (YES) Conference 2026, National Library of Indonesia, Jakarta, 8 Dec 2026 (PDF)</span><p>Maps 526 generating units (95.4 GW) and 933 substations to estimate zonal emission factors with and without captive coal. Captive units add up to 40% to the Sulawesi and Papua factors, and in five of eight zones exporters would pay more under the EU CBAM by verifying actual emissions than by taking the default value.</p></div></li><li><span>2025</span><div><a href="papers/arla-haramaini-2025-ict-pep-eco-en-liza.pdf">Eco En Liza — utilizing diesel-engine coolant waste energy as a source of electricity for micro-hydro power plants</a><span>2025 Intl. Conf. on Technology &amp; Policy in Energy &amp; Electric Power, IEEE (PDF)</span><p>Recovers waste heat from diesel-engine coolant to power micro-hydro: a circular-energy idea for off-grid and remote sites.</p></div></li><li><span>2024</span><div><a href="papers/haramaini-2024-jes-solar-adoption-socio-economic.pdf">Exploring the relationship between solar-panel adoption and socio-economic factors: urban households in developing countries</a><span>Journal of Electrical Systems 20(5s), 2737–2754 (PDF)</span><p>Links who adopts rooftop solar to income, HDI and consumption: evidence for targeted incentives and more equitable energy policy.</p></div></li></ul><details><summary>Show 7 more papers</summary><ul><li><span>2024</span><div><a href="https://ieeexplore.ieee.org/document/10732892" target="_blank" rel="noopener">Anti-Theft Power Smart Metering System</a><span>2024 Intl. Conf. on Technology &amp; Policy in Energy &amp; Electric Power, IEEE, Bali</span><p>A tamper-aware smart meter (STM32 + GPS/GPRS) that flags theft: helps utilities cut non-technical losses and recover revenue.</p></div></li><li><span>2022</span><div><a href="https://ieeexplore.ieee.org/document/9976521" target="_blank" rel="noopener">Comparison of medium-term load-forecasting methods (splitted linear regression &amp; artificial neural networks) in tropical regions</a><span>2022 3rd Intl. Conf. on Clean &amp; Green Energy Engineering, IEEE, Istanbul</span><p>Benchmarks statistical vs neural-network forecasting for tropical grids: guides planners in choosing the right demand-forecast method.</p></div></li><li><span>2022</span><div><a href="papers/haramaini-2022-cgee-net-metering-policy.pdf">Policy assessment of net metering: medium-voltage industrial consumers in Indonesia</a><span>2022 3rd Intl. Conf. on Clean &amp; Green Energy Engineering, IEEE, Istanbul (PDF)</span><p>Assesses net-metering policy for medium-voltage industry: quantifies the cost impact on prosumers and the grid.</p></div></li><li><span>2020</span><div><a href="https://scholar.google.com/citations?user=t8KBxqAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Electricity dynamic-tariff scenario for medium-voltage industrial customers to reduce production cost and peak load</a><span>AIP Conference Proceedings 2255(1), 020042</span><p>Models Time-of-Use tariffs for industry to shave peak load: a lever for cheaper generation and a flatter demand curve.</p></div></li><li><span>2019</span><div><a href="https://scholar.google.com/citations?user=t8KBxqAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Determination of optimal PV locations and capacity in radial distribution system to reduce power losses</a><span>Energy Procedia 156, 384–390, Elsevier</span><p>Finds where and how much solar to place on a radial feeder to minimise losses: a practical siting guide for distribution planners deploying PV cost-effectively.</p></div></li><li><span>2019</span><div><a href="https://doi.org/10.1016/j.egypro.2018.11.115" target="_blank" rel="noopener">Economic analysis of PV distributed-generation investment based on optimum capacity for power-loss reduction</a><span>Energy Procedia 156, 122–127, Elsevier</span><p>Evaluates the return on PV at its optimum capacity: helps utilities and investors judge when distributed solar actually pays off.</p></div></li><li><span>2019</span><div><a href="https://doi.org/10.1016/j.egypro.2018.11.108" target="_blank" rel="noopener">Sensitivity analysis of financial parameters in varying PV penetrations at the optimum location of a feeder</a><span>Energy Procedia 156, 95–99, Elsevier</span><p>Shows how project value shifts with tariff, IRR and CapEx: a risk map for financing solar under uncertainty.</p></div></li></ul></details><p style="margin-top:24px"><a class="more" href="https://scholar.google.com/citations?user=t8KBxqAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a></p></div>
   </div>
 </section>
 
@@ -646,33 +745,56 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
       <article>
         <figure class="rv"><img src="home/g/tv-brics-bricsterview-studio.webp" alt="Representing Indonesia at TV BRICS" width="960" height="638" fetchpriority="low" decoding="async"><figcaption>In the BRICSterview studio, TV BRICS, Moscow, 18 November 2026</figcaption></figure>
         <h3><a class="more" href="https://tvbrics.com/en/shows/interussia-international-fellowship-programme-brings-together-energy-sector-specialists-from-asean-c/" target="_blank" rel="noopener">TV BRICS</a>, November 2026</h3>
-        <p>A feature on the InteRussia fellowship, published in five languages, and a quote on Indonesia&#8217;s nuclear power plans.</p>
+        <p>TV BRICS covered the fellowship that brought energy specialists from five ASEAN countries to Russia, and published it in five languages. It also <a href="https://tvbrics.com/en/news/asean-fellows-explore-history-and-modern-technologies-of-russia-s-nuclear-industry/" target="_blank" rel="noopener">quoted me</a> on Indonesia&#8217;s cooperation with Russia on a floating nuclear power plant of around 200 MW.</p>
       </article>
       <article>
-        <figure class="rv"><img src="home/g/global-energy-interview.webp" alt="Interviewed by the Global Energy Association" width="960" height="570" fetchpriority="low" decoding="async"><figcaption>On camera for the Global Energy Association, Moscow, November 2026</figcaption></figure>
+        <figure class="rv"><a class="vid" data-yt="zYX7dv4YWB8" href="https://www.youtube.com/watch?v=zYX7dv4YWB8" target="_blank" rel="noopener"><img src="home/g/global-energy-interview.webp" alt="Interviewed by the Global Energy Association" width="960" height="570" fetchpriority="low" decoding="async"></a><figcaption>On camera for the Global Energy Association, Moscow, November 2026</figcaption></figure>
         <h3><a class="more" href="https://www.youtube.com/watch?v=zYX7dv4YWB8" target="_blank" rel="noopener">Global Energy</a>, November 2026</h3>
-        <p>Interviewed for Indonesia in the Association&#8217;s film on energy specialists from ASEAN countries.</p>
+        <p>During our visit to Moscow the Association introduced the ASEAN fellows to its work and to the Global Energy Prize. I was interviewed for Indonesia in its film.</p>
       </article>
       <article>
         <p class="quote">&#8220;Studying energy in Russia is like studying football in Brazil.&#8221;</p>
         <h3><a class="more" href="https://www.fontanka.ru/2026/12/10/76823460/" target="_blank" rel="noopener">Fontanka</a>, 10 December 2026</h3>
-        <p>My comment on a fuel quality visit in St. Petersburg, translated from the Russian. 178.ru and Neva1 also ran the story.</p>
+        <p>I said this at a Gazpromneft filling station in St. Petersburg, where fuel is tracked from the tanker to the nozzle. I added that I would like to bring some of those rules home to Indonesia. Translated from the Russian; <a href="https://178.ru/text/gorod/2026/12/10/76824277/" target="_blank" rel="noopener">178.ru</a> and <a href="https://neva1.ru/gorod/put-topliva-kak-kontroliruyut-kachestvo-na-azs-id694284/" target="_blank" rel="noopener">Neva1</a> also ran the story.</p>
       </article>
       <article>
         <p class="quote">Engineers from five ASEAN countries see how fuel is counted.</p>
         <h3><a class="more" href="profile.html#project-video">Yamal 1 TV report</a>, 15 December 2026</h3>
-        <p>A television report on the same visit to a Gazpromneft filling station. I appear in the video.</p>
+        <p>A four-minute television report on the same visit, in Russian. It shows fuel tankers fitted with sensors, a mobile fuel-quality laboratory and chargers for electric vehicles. I appear in the report.</p>
       </article>
     </div>
-    <p class="press-more"><a class="more" href="profile.html#project-video">Watch the videos</a></p>
+    <p class="press-more"><a class="more" href="profile.html#project-video">Watch all the videos</a></p>
+  </div>
+</section>
+
+<section id="abroad">
+  <div class="in two" style="padding-top:0">
+    <h2>Abroad and in the community</h2>
+    <div class="acc"><details name="abroad" open><summary><h3>InteRussia Fellowship, Russia 2026</h3></summary><p>I was one of Indonesia&#8217;s fellows in the InteRussia programme <i>Changing Energy Landscape</i> for ASEAN energy experts, in Moscow and St. Petersburg from 9 November to 6 December 2026. Fellows came from Malaysia, Indonesia, the Philippines, Vietnam and Cambodia.</p><ul><li><b>What we studied:</b> energy security, new energy markets, AI for energy, climate transition plans and working across cultures.</li><li><b>Where we went:</b> TV BRICS, the Global Energy Association, Transneft and its control room, the Rosseti analytical centre, Gorelectrotrans, the Lakhta Center and the Leningrad Nuclear Power Plant.</li><li><b>What I presented:</b> hosting capacity maps for solar and EV charging in West Java, at the Energetika XXI conference; and our team&#8217;s Surya Rimba proposal for Nusantara, at the Eurasian Economic Perspective forum.</li></ul></details>
+<details name="abroad"><summary><h3>AICEE 2025, Kuala Lumpur</h3></summary><p><b>Kuala Lumpur, Malaysia</b>, presented <b>EnerBit</b>, my research on energy monetisation: turning idle and surplus generating capacity, such as Indonesia&#8217;s under-used geothermal baseload, into value through regulated Bitcoin mining as an interim path while the renewable build-out continues. The model maps ~7 GW of spare capacity to a potential ~56,640 BTC per year.</p></details>
+<details name="abroad"><summary><h3>Conferences in six cities</h3></summary><p><b>Jakarta (YES 2026) · St. Petersburg (2026) · Kuala Lumpur (AICEE 2025) · Bali (2024) · Istanbul (2022) · Nagoya (2019)</b>, presenting peer-reviewed research at IEEE and international power-and-energy conferences.</p></details>
+<details name="abroad"><summary><h3>Australia Awards, Griffith University</h3></summary><p><b>Australia Awards Short Course, Waste-to-Energy, Griffith University (2023)</b>, lectures and workshops on converting municipal and industrial waste into reliable electricity, and an Award Project (action plan) to apply the learning in Indonesia&#8217;s power sector, building on my earlier monitoring of the PLTSa Bantargebang waste-to-energy plant at PLN.</p></details>
+<details name="abroad"><summary><h3>Esri Indonesia Fellowship 2026</h3></summary><p><b>Participant</b>, a GIS spatial-analysis project mapping electrical infrastructure: a satellite-based street-light inventory for Indramayu (PJU Indramayu) using ArcGIS and VIIRS night-lights data.</p></details>
+<details name="abroad"><summary><h3>IEEE membership</h3></summary><p><b>IEEE Professional Member</b>, active in the power &amp; energy community.</p></details>
+<details name="abroad"><summary><h3>Teaching and volunteering</h3></summary><p><b>PLN Mengajar · UI Mengajar</b>, volunteer instructor delivering energy-literacy education to schools and communities.</p></details>
+<details name="abroad"><summary><h3>Awards</h3></summary><ul><li>PLN West Java Innovation Champion, 2025</li><li>3rd place, PLN National Innovation Awards, 2024</li><li>The Ariel Liebman RACE for 2030 Monash Indonesia Ph.D. Program scholarship, 2025</li><li>PLN Leadership Awards, 2022</li><li>3rd Winner, PLN English Olympiads, 2021</li></ul></details>
+<details name="abroad"><summary><h3>Certifications</h3></summary><ul><li>Electricity Usage Enforcement Supervisor, ESDM, 2025</li><li>Assistant Manager, Distribution-to-End-User Services, ESDM, 2025</li><li>Assistant Manager, Low-Voltage Power Distribution, ESDM, 2022</li><li>IELTS 6.5, British Council, 2025</li></ul></details>
+</div>
   </div>
 </section>
 
 <section class="pics" id="photos">
   <div class="in">
     <h2>In pictures</h2>
-    <div class="cats" role="group" aria-label="Filter photos"><button type="button" data-c="all" aria-pressed="true">All</button><button type="button" data-c="fellowship" aria-pressed="false">Fellowship</button><button type="button" data-c="speaker" aria-pressed="false">Speaking</button><button type="button" data-c="media" aria-pressed="false">Media</button><button type="button" data-c="asean" aria-pressed="false">Diplomacy</button><button type="button" data-c="power" aria-pressed="false">Power systems</button><button type="button" data-c="education" aria-pressed="false">Education</button><button type="button" data-c="innovation" aria-pressed="false">Innovation</button><button type="button" data-c="teaching" aria-pressed="false">Teaching</button></div>
-    <div class="jg"><figure data-c="fellowship" style="--r:1.829"><button type="button" data-full="interussia/changing-energy-landscape-group.jpg" data-d="Representing Indonesia and PT PLN (Persero) in the InteRussia Fellowship Programme in Energy, Changing Energy Landscape for ASEAN experts (Moscow and St. Petersburg, 9 November – 6 December 2026), which brings together energy professionals from Malaysia, Indonesia, the Philippines, Vietnam and Cambodia. The programme is run by InteRussia with the Gorchakov Fund, the St. Petersburg State University of Economics (UNECON), the Russia–ASEAN Business Council, the Presidential Grants Foundation, TV BRICS, Global Energy and the Russian Energy Agency, and is a platform for sharing expertise and building professional ties between Russia and ASEAN."><img src="home/g/changing-energy-landscape-group.webp" alt="InteRussia Fellowship — Indonesia in the ASEAN Delegation" width="960" height="525" loading="lazy" decoding="async"></button><figcaption><b>InteRussia Fellowship — Indonesia in the ASEAN Delegation</b><span>Changing Energy Landscape, UNECON, St. Petersburg, Russia, 10 November 2026</span></figcaption></figure>
+    <div class="show" id="show" role="group" aria-roledescription="carousel" aria-label="Photo slideshow" hidden>
+      <div class="stage"><img alt=""><img alt=""></div>
+      <div class="say"><h3 id="s-h"></h3><p id="s-m"></p><p id="s-d" tabindex="0"></p>
+        <div class="ctl"><button class="txt" type="button" data-a="-1">Previous</button><button class="txt" type="button" data-a="p">Pause</button><button class="txt" type="button" data-a="1">Next</button><span id="s-n"></span></div></div>
+      <div class="bar"><i></i></div>
+    </div>
+    <div class="cats" role="group" aria-label="Choose photo category"><button type="button" data-c="all" aria-pressed="true">All</button><button type="button" data-c="fellowship" aria-pressed="false">Fellowship</button><button type="button" data-c="speaker" aria-pressed="false">Speaking</button><button type="button" data-c="media" aria-pressed="false">Media</button><button type="button" data-c="asean" aria-pressed="false">Diplomacy</button><button type="button" data-c="power" aria-pressed="false">Power systems</button><button type="button" data-c="education" aria-pressed="false">Education</button><button type="button" data-c="innovation" aria-pressed="false">Innovation</button><button type="button" data-c="teaching" aria-pressed="false">Teaching</button></div>
+    <div class="all"><button class="pill" id="gall" type="button" aria-expanded="false" hidden>See these photos as a grid</button></div>
+    <div class="jg" id="jg"><figure data-c="fellowship" style="--r:1.829"><button type="button" data-full="interussia/changing-energy-landscape-group.jpg" data-d="Representing Indonesia and PT PLN (Persero) in the InteRussia Fellowship Programme in Energy, Changing Energy Landscape for ASEAN experts (Moscow and St. Petersburg, 9 November – 6 December 2026), which brings together energy professionals from Malaysia, Indonesia, the Philippines, Vietnam and Cambodia. The programme is run by InteRussia with the Gorchakov Fund, the St. Petersburg State University of Economics (UNECON), the Russia–ASEAN Business Council, the Presidential Grants Foundation, TV BRICS, Global Energy and the Russian Energy Agency, and is a platform for sharing expertise and building professional ties between Russia and ASEAN."><img src="home/g/changing-energy-landscape-group.webp" alt="InteRussia Fellowship — Indonesia in the ASEAN Delegation" width="960" height="525" loading="lazy" decoding="async"></button><figcaption><b>InteRussia Fellowship — Indonesia in the ASEAN Delegation</b><span>Changing Energy Landscape, UNECON, St. Petersburg, Russia, 10 November 2026</span></figcaption></figure>
 <figure data-c="speaker" style="--r:1.247"><button type="button" data-full="interussia/eurasian-forum-speaking.jpg" data-d="The argument in one line: same sun, same panels, and the difference is where they go. Put them on roofs, reservoirs and degraded land instead of a cleared hillside, and IKN gets clean power every hour while the forest stays standing. We closed with three next steps: a zero-forest rule from the IKN Authority (OIKN), a hydrogen regulation from the Ministry of Energy and Mineral Resources (ESDM), and a pilot tender from PLN."><img src="home/g/eurasian-forum-speaking.webp" alt="Presenting Surya Rimba at the forum" width="960" height="770" loading="lazy" decoding="async"></button><figcaption><b>Presenting Surya Rimba at the forum</b><span>Eurasian Economic Perspective, UNECON, St. Petersburg, Russia, 25 to 26 November 2026</span></figcaption></figure>
 <figure data-c="education" style="--r:1.500"><button type="button" data-full="race2030/talrf2030-award.jpg" data-d="Receiving the scholarship award at the celebration of the Ariel Liebman RACE for 2030 Monash University, Indonesia Ph.D. Program — nine fully funded doctorates for Indonesians who have contributed to the country’s energy sector, backed jointly by Monash University Indonesia, the RACE for 2030 Cooperative Research Centre and PT PLN (Persero). The programme is named in honour of the late Professor Ariel Liebman, Director of the Monash Energy Institute, whose vision for Australia–Indonesia energy collaboration shaped it."><img src="home/g/talrf2030-award.webp" alt="The Ariel Liebman RACE for 2030 Monash Indonesia Ph.D. Program" width="960" height="640" loading="lazy" decoding="async"></button><figcaption><b>The Ariel Liebman RACE for 2030 Monash Indonesia Ph.D. Program</b><span>Monash University, Indonesia, Jakarta, 2025</span></figcaption></figure>
 <figure data-c="asean" style="--r:0.720"><button type="button" data-full="interussia/embassy-moscow-handshake.jpg" data-d="Received at the Embassy of the Republic of Indonesia in Moscow, in front of the Indonesian and Russian flags. While in Russia as Indonesia’s energy fellow, I called on the Embassy to report on the InteRussia programme and to discuss how energy cooperation between the two countries can serve Indonesia’s energy transition."><img src="home/g/embassy-moscow-handshake.webp" alt="At the Embassy of the Republic of Indonesia in Moscow" width="461" height="820" loading="lazy" decoding="async"></button><figcaption><b>At the Embassy of the Republic of Indonesia in Moscow</b><span>Embassy of the Republic of Indonesia, Moscow, Russia, November 2026</span></figcaption></figure>
@@ -731,7 +853,29 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
 <figure data-c="teaching" style="--r:0.804"><button type="button" data-full="fmf.jpg" data-d="Featured presenter at the UI Electrical Engineering Friday Morning Forum (Series 55), presenting doctoral research on a hybrid machine-learning model for detecting electricity theft on non-smart-grid networks with multidimensional analysis — under the Smart Grid Research Group (SGRG)."><img src="home/g/fmf.webp" alt="Friday Morning Forum (FMF-55) — UI" width="659" height="820" loading="lazy" decoding="async"></button><figcaption><b>Friday Morning Forum (FMF-55) — UI</b><span>Departemen Teknik Elektro, Universitas Indonesia, 2024</span></figcaption></figure>
 <figure data-c="teaching" style="--r:0.720"><button type="button" data-full="UI-MENGAJAR.jpg" data-d="Volunteered as an instructor in the UI Mengajar programme — travelling to under-served schools to deliver energy-literacy lessons and encourage students to pursue science and engineering."><img src="home/g/ui-mengajar.webp" alt="UI Mengajar — Volunteer Teaching" width="379" height="820" loading="lazy" decoding="async"></button><figcaption><b>UI Mengajar — Volunteer Teaching</b><span>Universitas Indonesia</span></figcaption></figure>
 </div>
-    <div class="all"><button class="pill" id="gall" type="button" hidden>Show all 58 photos</button></div>
+  </div>
+</section>
+
+<section class="ideas" id="ideas">
+  <div class="in">
+    <h2>What I think</h2>
+    <p class="sub">Three ideas I like to discuss. <a href="profile.html#expertise">Read all nine on the full profile</a>.</p>
+    <div class="work-g"><article><h3>Indonesia's grid isn't ready for rooftop solar, and net metering is making it worse</h3><p>The current 1:0.65 export ratio penalizes industrial prosumers while grid infrastructure remains underprepared for bidirectional flow. My 21 MW Bekasi case showed a cumulative consumer loss of −$2,102 over two years. Indonesia needs dynamic net metering, not a static punitive multiplier.</p><small>Based on IEEE CGEE 2022 · Bekasi 2020–2022</small></article><article><h3>PLN's idle geothermal capacity is a missed opportunity at national scale</h3><p>Indonesia has 40% of the world's geothermal potential but uses less than 10%. Paired with the right monetization model, its baseload stability could transform PLN's finances. EnerBit explores one path: regulated Bitcoin mining as intermediate value capture while renewable buildout continues.</p><small>Personal thesis · EnerBit research 2025</small></article><article><h3>Time-of-Use tariffs could cut Java-Madura-Bali peak costs by Rp 3.6 trillion a year</h3><p>30 industrial customers in PLN Bekasi showed mid-peak demand elasticity of −0.3: they will shift load when the incentive is real. That's a 2.59% daily generation-cost reduction across the interconnection. Dynamic pricing needs political will more than technology.</p><small>Dynamic tariff scenario analysis · UI 2018</small></article></div>
+  </div>
+</section>
+
+<section class="res" id="questions">
+  <div class="in two">
+    <h2>Questions people ask</h2>
+    <div class="acc"><details name="faq" open><summary><h3>Who is Dr. Qashtalani Haramaini?</h3></summary><p>Dr. Qashtalani Haramaini, S.T., M.T. is an Indonesian energy systems expert and researcher. He holds a <b>Ph.D. in Electrical Engineering (Power Systems)</b> from Universitas Indonesia and is completing a <b>second Ph.D. at Monash University</b> under the RACE for 2030 Cooperative Research Centre, researching Indonesia's electric-vehicle ecosystem. He is <b>Energy Transaction Manager at PT PLN (Persero)</b> with more than ten years in Indonesia's electricity sector, and the founder of <b>EnVisor</b> (envisor.org), an energy-efficiency company spanning consultancy, an academy, EPC and an AI energy advisor.</p></details>
+<details name="faq"><summary><h3>What makes him an expert in Indonesia's energy transition?</h3></summary><p>He combines a doctorate in power systems with operational responsibility <b>inside</b> PT PLN (Persero), Indonesia's state electricity utility — so his research is validated on live distribution networks rather than in simulation only. His peer-reviewed work covers distributed solar PV siting and economics, net-metering policy for medium-voltage industrial consumers, Time-of-Use and dynamic tariffs, demand-side management, and load forecasting for tropical grids — the core policy levers of the energy transition. He has <b>10 peer-reviewed papers, 61 citations and an h-index of 4</b>.</p></details>
+<details name="faq"><summary><h3>What is his research on electric vehicles (EV)?</h3></summary><p>His current doctoral research at Monash University — <i>Pathways to Advancing Sustainable Transportation: A Focus on Indonesia's EV Ecosystem</i> — is carried out under the <b>RACE for EVs</b> program and supervised at Monash Art, Design and Architecture. It examines what Indonesia's <b>charging infrastructure, electricity tariffs and urban form</b> must become for electric vehicles to scale nationally.</p></details>
+<details name="faq"><summary><h3>What has he done with AI and data analytics in energy?</h3></summary><p>He built a machine-learning <b>electricity fraud-detection system</b> at PT PLN that raised the field-inspection hit rate from roughly <b>15% to roughly 77%</b>, recovering lost revenue on a non-smart-grid network — work that won 3rd place at the PLN National Innovation Awards 2024 and made him PLN West Java Innovation Champion 2025. Other applied AI work includes <b>CERDAS</b>, a complaint-prediction model; medium-term load forecasting with neural networks; a tamper-aware smart meter; and satellite night-lights plus GIS analysis of electrical infrastructure under the Esri Fellowship 2026. He also founded <b>EnVisor</b> (envisor.org), an energy-efficiency company whose AI energy advisor sits alongside its consultancy, academy and EPC work.</p></details>
+<details name="faq"><summary><h3>What does he consult and advise on?</h3></summary><p>He is engaged as an <b>energy consultant and expert advisor</b> across six areas: energy transition strategy and policy; EV ecosystems and charging infrastructure; AI and data analytics for utilities; distribution performance and loss reduction; solar PV siting, economics and technical review; and executive training and capacity building. Clients include utilities and system operators, regulators and government bodies, renewable developers, investors, industrial energy users, and universities. He also takes engagements on <b>power system studies</b>, <b>energy geopolitics and energy security</b>, <b>nuclear power</b>, <b>green policy</b>, <b>renewable energy certificates</b>, <b>energy investment</b>, <b>data-centre power supply</b> and <b>Indonesia&#8217;s energy market</b>. <a href="energy-expert.html">See the full advisory page</a>.</p></details>
+<details name="faq"><summary><h3>Which consulting services does he offer to companies and investors?</h3></summary><p>He accepts consulting and expert-advisory engagements on <b>power system studies</b> (generation adequacy, reserve margins, transmission and distribution reliability, interconnection); <b>energy geopolitics</b> and <b>energy security</b>; <b>nuclear power</b> in Indonesia; <b>green and climate policy</b>; <b>renewable energy certificates (RECs)</b> and related green-power instruments such as net metering; <b>energy investment</b>; <b>power supply for data centres</b>; and <b>Indonesia&#8217;s electricity and energy market</b>. A recent example: as an expert consultant with PT Arches as the client, he explained the power systems of Bintan and Karimun in the Riau Islands, covering capacity, demand, renewables, industrial tariffs, reliability and the Batam–Bintan interconnection, using public data from PLN&#8217;s RUPTL 2025–2034.</p></details>
+<details name="faq"><summary><h3>Does he take on international clients outside Indonesia?</h3></summary><p>Yes. He works in <b>English and Bahasa Indonesia</b>, remotely or on site, and has an established international footprint: doctoral research at <b>Monash University</b> in Australia under the RACE for 2030 Cooperative Research Centre, an Australia Awards short course at <b>Griffith University</b>, IEEE professional membership, and conference presentations in Kuala Lumpur, Bali, Istanbul and Nagoya. He is based in Indramayu and Jakarta, Indonesia (UTC+7) — a time zone that overlaps the Asia-Pacific working day and the European morning.</p></details>
+<details name="faq"><summary><h3>Is he available for consulting or advisory work on the energy transition?</h3></summary><p>Yes. He is open to research partnerships, AI collaborations and advisory or consulting engagements on Indonesia's energy transition, EV ecosystem and AI for utilities. He works in <b>Bahasa Indonesia and English</b> and is based in Indramayu and Jakarta, Indonesia. Reach him on <a href="https://www.linkedin.com/in/qashtalani-haramaini" target="_blank" rel="noopener">LinkedIn</a> or by <a href="mailto:qashtalani.haramaini@envisor.org">email</a>.</p></details>
+</div>
   </div>
 </section>
 
@@ -740,14 +884,15 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
   <div class="in two">
     <div>
       <h2>Let&#8217;s build a smarter grid</h2>
-      <p class="lead">Need a second opinion on an energy project, a policy or a dataset? Send me a message. I work in English and Bahasa Indonesia, remotely or on site.</p>
+      <p class="lead">Need a second opinion on an energy project, a policy or a dataset? Send me a message. I work in English and Bahasa Indonesia, remotely or on site, from Indramayu and Jakarta (UTC+7).</p>
+      <div class="btns"><a class="pill" href="https://wa.me/6285260409720?text=Hello%20Dr.%20Qashtalani%2C%20I%20found%20your%20website%20and%20would%20like%20to%20talk%20about%20" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
     </div>
-    <form id="cform" action="mailto:qastill@gmail.com" method="post" enctype="text/plain">
+    <form id="cform" action="mailto:qashtalani.haramaini@envisor.org" method="post" enctype="text/plain">
       <label>Name<input name="name" autocomplete="name" required></label>
       <label>Email<input name="email" type="email" autocomplete="email" required></label>
       <label>Message<textarea name="message" required></textarea></label>
-      <button class="pill" type="submit">Send</button>
-      <small id="cnote" role="status">Send opens your own email app with the message filled in.</small>
+      <div class="btns"><button class="pill" type="submit" value="wa">Send on WhatsApp</button><button class="pill line-b" type="submit" value="mail">Send by email</button></div>
+      <small id="cnote" role="status">This opens WhatsApp or your email app with the message filled in.</small>
     </form>
   </div>
 </section>
@@ -760,36 +905,65 @@ footer a:hover{text-decoration:underline;text-underline-offset:.3em}
 
 <footer>
   <div class="in">
-    <span><b>Email</b><a href="mailto:qastill@gmail.com">qastill@gmail.com</a></span>
+    <span><b>Email</b><a href="mailto:qashtalani.haramaini@envisor.org">qashtalani.haramaini@envisor.org</a></span>
     <span><b>WhatsApp</b><a href="https://wa.me/6285260409720" target="_blank" rel="noopener">+62 852-6040-9720</a></span>
     <span><b>LinkedIn</b><a href="https://www.linkedin.com/in/qashtalani-haramaini" target="_blank" rel="noopener">qashtalani-haramaini</a></span>
   </div>
 </footer>
+<a class="pill wa" id="wa" href="https://wa.me/6285260409720?text=Hello%20Dr.%20Qashtalani%2C%20I%20found%20your%20website%20and%20would%20like%20to%20talk%20about%20" target="_blank" rel="noopener">WhatsApp</a>
 
 <script>
 // Sections of the earlier one-page site now live on profile.html: keep old links such as /#research working.
 (function(){ var h=location.hash; if(h.length>1&&!document.getElementById(h.slice(1))) location.replace('profile.html'+h); })();
 document.getElementById('cform').addEventListener('submit',function(e){
-  e.preventDefault(); var d=new FormData(this), n=d.get('name');
-  location.href='mailto:qastill@gmail.com?subject='+encodeURIComponent('Website enquiry from '+n)+'&body='+encodeURIComponent(d.get('message')+'\n\n'+n+'\n'+d.get('email'));
-  document.getElementById('cnote').textContent='If your email app did not open, write to qastill@gmail.com.';
+  e.preventDefault(); var d=new FormData(this), n=d.get('name'), note=document.getElementById('cnote');
+  if(e.submitter&&e.submitter.value==='mail'){
+    location.href='mailto:qashtalani.haramaini@envisor.org?subject='+encodeURIComponent('Website enquiry from '+n)+'&body='+encodeURIComponent(d.get('message')+'\n\n'+n+'\n'+d.get('email'));
+    note.textContent='If your email app did not open, write to qashtalani.haramaini@envisor.org.';
+  } else {
+    window.open('https://wa.me/6285260409720?text='+encodeURIComponent('Hello Dr. Qashtalani, this is '+n+' ('+d.get('email')+').\n\n'+d.get('message')),'_blank','noopener');
+    note.textContent='If WhatsApp did not open, message +62 852-6040-9720.';
+  }
 });
 </script>
 <script>
 (function(){
   var $=function(s,e){return Array.prototype.slice.call((e||document).querySelectorAll(s))}, still=!document.documentElement.classList.contains('anim');
-  // Gallery: filter, show all, open one photo with its full description
-  var figs=$('.jg figure'), all=document.getElementById('gall'), btns=$('.cats button'), cat='all', open=false, FIRST=11;
-  function draw(){ figs.forEach(function(f,i){ f.hidden = cat==='all' ? (!open&&i>=FIRST) : f.dataset.c!==cat }); all.hidden = open||cat!=='all'; }
-  btns.forEach(function(b){ b.addEventListener('click',function(){ cat=b.dataset.c; btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)}); draw(); }) });
-  all.addEventListener('click',function(){ open=true; draw(); figs[FIRST].querySelector('button').focus(); }); draw();
+  // Slideshow: plays by itself, categories below choose what it shows, the grid lists the same photos
+  var figs=$('.jg figure'), jg=document.getElementById('jg'), all=document.getElementById('gall'), btns=$('.pics .cats button'), set=figs, pos=0;
+  var box=document.getElementById('show'), im=$('.stage img'), gBar=box.querySelector('.bar i'), pb2=box.querySelector('[data-a=p]'), gPaused=still, gSeen=false, gOver=false, gFront=0;
+  function gHold(){ box.classList.toggle('hold',gPaused||gOver||!gSeen); }
+  function data(f){ var b=f.querySelector('button'),t=b.querySelector('img'); return {full:innerWidth>900?b.dataset.full:t.getAttribute('src'),alt:t.alt,h:f.querySelector('b').textContent,m:f.querySelector('figcaption span').textContent,d:b.dataset.d}; }
+  function gSlide(k){ pos=(k+set.length)%set.length; var d=data(set[pos]), a=im[gFront^=1], b=im[gFront^1];
+    a.onload=function(){ a.classList.add('on'); b.classList.remove('on'); }; a.alt=d.alt; b.alt=''; a.src=d.full; if(a.complete) a.onload();
+    document.getElementById('s-h').textContent=d.h; document.getElementById('s-m').textContent=d.m; document.getElementById('s-d').textContent=d.d; document.getElementById('s-n').textContent=(pos+1)+' of '+set.length;
+    gBar.classList.remove('go'); void gBar.offsetWidth; gBar.style.animationDuration=Math.min(16,5+d.d.length*.018)+'s'; if(!still||!gPaused) gBar.classList.add('go'); }
+  gBar.addEventListener('animationend',function(){ gSlide(pos+1); new Image().src=data(set[(pos+1)%set.length]).full; });
+  box.addEventListener('click',function(e){ var a=e.target.dataset.a; if(!a) return; if(a==='p'){ gPaused=!gPaused; pb2.textContent=gPaused?'Play':'Pause'; gOver=false; if(!gPaused&&!gBar.classList.contains('go')) gBar.classList.add('go'); gHold(); } else gSlide(pos+(+a)); });
+  var stg=box.querySelector('.stage'), say=box.querySelector('.say');
+  [stg,say].forEach(function(x){ x.addEventListener('mouseenter',function(){gOver=true;gHold()}); x.addEventListener('mouseleave',function(){gOver=false;gHold()}); });
+  box.addEventListener('focusin',function(e){ if(e.target.matches(':focus-visible')&&e.target!==pb2){gOver=true;gHold()} }); box.addEventListener('focusout',function(){gOver=false;gHold()});
+  btns.forEach(function(b){ b.addEventListener('click',function(){ var c=b.dataset.c; btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)}); set=figs.filter(function(f){ return !(f.hidden=c!=='all'&&f.dataset.c!==c); }); gSlide(0); }) });
+  all.addEventListener('click',function(){ jg.hidden=!jg.hidden; all.setAttribute('aria-expanded',!jg.hidden); all.textContent=jg.hidden?'See these photos as a grid':'Hide the grid'; });
+  jg.hidden=true; all.hidden=false; box.hidden=false; if(still) pb2.textContent='Play';
+  if(window.IntersectionObserver) new IntersectionObserver(function(e){ var v=e[0].isIntersecting; if(v&&!im[gFront].src) gSlide(0); gSeen=v; gHold(); },{threshold:.35}).observe(stg); else { gSeen=true; gSlide(0); }
+  gHold();
+  // One photo with its full description
   var lb=document.getElementById('lb'), cur=0;
-  function show(i){ cur=i; var f=figs[i], b=f.querySelector('button'), im=lb.querySelector('img'); im.src=b.dataset.full; im.alt=f.querySelector('img').alt;
+  function show(i){ cur=i; var f=figs[i], b=f.querySelector('button'), g=lb.querySelector('img'); g.src=b.dataset.full; g.alt=f.querySelector('img').alt;
     document.getElementById('lb-h').textContent=f.querySelector('b').textContent; document.getElementById('lb-m').textContent=f.querySelector('figcaption span').textContent; document.getElementById('lb-d').textContent=b.dataset.d; }
-  function step(d){ var v=figs.filter(function(f){return !f.hidden}), k=v.indexOf(figs[cur]); show(figs.indexOf(v[(k+d+v.length)%v.length])); }
+  function step(d){ show(figs.indexOf(set[(set.indexOf(figs[cur])+d+set.length)%set.length])); }
   figs.forEach(function(f,i){ f.querySelector('button').addEventListener('click',function(){ show(i); lb.showModal(); }) });
   lb.addEventListener('click',function(e){ var s=e.target.dataset.s; if(e.target===lb||s==='0') lb.close(); else if(s) step(+s); });
   lb.addEventListener('keydown',function(e){ if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1); });
+  // EnVisor projects by field
+  var et=$('.env .cats button'), ec=$('#egrid article');
+  function eset(g){ et.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.g===g)}); ec.forEach(function(x){x.hidden=x.dataset.g!==g}); }
+  et.forEach(function(b){ b.addEventListener('click',function(){eset(b.dataset.g)}) }); eset('0');
+  // YouTube loads only after a click
+  $('[data-yt]').forEach(function(a){ a.addEventListener('click',function(e){ if(e.metaKey||e.ctrlKey) return; e.preventDefault(); var f=document.createElement('iframe'); f.className='vf'; f.title='Global Energy Association film'; f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true; f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1'; a.replaceWith(f); f.focus(); }) });
+  // The floating WhatsApp button steps aside where the page already shows one
+  if(window.IntersectionObserver){ var wa=document.getElementById('wa'), n={}, wo=new IntersectionObserver(function(es){ es.forEach(function(e){n[e.target.id||'hero']=e.isIntersecting}); wa.classList.toggle('off',!!(n.hero||n.contact)); }); wo.observe(document.querySelector('.hero')); wo.observe(document.getElementById('contact')); }
   if(still) return;
   // Headings rise word by word
   $('h1,h2').forEach(function(h){ var w=h.textContent.trim().split(/\s+/); h.textContent=''; w.forEach(function(t,i){ var a=document.createElement('span'),b=document.createElement('span'); a.className='w'; b.textContent=t; b.style.setProperty('--i',i); a.appendChild(b); if(i) h.appendChild(document.createTextNode(' ')); h.appendChild(a); }); });
