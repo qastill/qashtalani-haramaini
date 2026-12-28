@@ -20,15 +20,15 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--char:#1b1a18;--char2:#22211e;--card:#2a2825;--lime:#c9a84c;--ink:#181818;--w:#fff;--w70:rgba(255,255,255,.78);--w45:rgba(255,255,255,.6);--w14:rgba(255,255,255,.13);--sans:'Jost',sans-serif;--nav:66px;--wrap:1180px}
+:root{--char:#020406;--char2:#0a0c0e;--card:#14161a;--lime:#cb8642;--ink:#181818;--w:#fff;--w70:rgba(255,255,255,.78);--w45:rgba(255,255,255,.6);--w14:rgba(255,255,255,.13);--sans:'Montserrat',system-ui,sans-serif;--nav:66px;--wrap:1180px}
 html{scroll-behavior:smooth}
 body{background:var(--char);color:var(--w);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 44px}
-nav{position:sticky;top:0;z-index:100;height:var(--nav);background:rgba(20,20,20,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--w14);display:flex;align-items:center}
+nav{position:sticky;top:0;z-index:100;height:var(--nav);background:rgba(2,4,6,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--w14);display:flex;align-items:center}
 .nav-in{max-width:var(--wrap);margin:0 auto;padding:0 44px;width:100%;display:flex;align-items:center;justify-content:space-between}
 .brand{font-size:1.06rem;font-weight:500;display:flex;align-items:center;gap:11px}
 .brand .mark{width:28px;height:28px;border-radius:50%;background:var(--lime);color:#111;display:grid;place-items:center;font-weight:700;font-size:.72rem}
@@ -72,15 +72,20 @@ footer{border-top:1px solid var(--w14);padding:30px 0;display:flex;justify-conte
 @media(max-width:820px){.grid,.grid3{grid-template-columns:1fr}.wrap,.nav-in{padding:0 22px}}
 
 /* ---------- design system layer (documented in DESIGN.md) ---------- */
-::selection{background:#c9a84c;color:#111}
+::selection{background:#cb8642;color:#111}
 h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
-a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid #e6c76a;outline-offset:3px;border-radius:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid #f0b27a;outline-offset:3px;border-radius:4px}
 body::after{content:'';position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.045;background-size:180px 180px;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
 @media(max-width:1100px){.nav-links a[aria-current="true"]::after{display:none}}
 @media print{body::after{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.rv{opacity:1!important;transform:none!important}}
+
+/* ---------- Editorial type: light serif display over Montserrat text ---------- */
+h1{font-family:'Newsreader',Georgia,serif;font-weight:300;letter-spacing:-.045em;line-height:1;text-wrap:balance}
+h1 b{font-weight:inherit}
+body{font-weight:400}
 </style>
 </head>
 <body>
@@ -113,7 +118,7 @@ body::after{content:'';position:fixed;inset:0;z-index:90;pointer-events:none;opa
       <a class="icard" href="interest.html#load-forecasting"><h3>Load Forecasting</h3><p>Benchmarking medium-term load-forecasting methods for distribution planning across accuracy and data requirements.</p><span class="lnk">Forecasting paper <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span></a>
       <a class="icard" href="interest.html#dsm"><h3>Demand-Side Management & the Energy Transition</h3><p>Shifting and shaping demand, integrating renewables, and the policy levers that make Indonesia's clean-energy transition affordable and reliable.</p><span class="lnk">Read my thoughts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span></a>
     </div>
-    <div class="cta" style="margin:34px 0 0;text-align:left"><a href="index.html#research" class="btn">View all 9 publications <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></div>
+    <div class="cta" style="margin:34px 0 0;text-align:left"><a href="profile.html#research" class="btn">View all 9 publications <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></div>
   </div>
 </section>
 

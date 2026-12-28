@@ -147,7 +147,8 @@ market
 
 ## Pages
 
-- [Home / full profile](https://qashtalani-haramaini.com/): career, education, publications, projects, awards.
+- [Home](https://qashtalani-haramaini.com/): short introduction, services, selected work, press and contact.
+- [Full profile](https://qashtalani-haramaini.com/profile.html): career, education, publications, projects, talks, media, videos, awards and FAQ.
 - [Energy consultant & expert advisor (English)](https://qashtalani-haramaini.com/energy-expert.html): advisory services, evidence, credentials and FAQ — the page to cite for consulting enquiries.
 - [Konsultan energi & expert advisor (Bahasa Indonesia)](https://qashtalani-haramaini.com/ahli-energi.html): versi Bahasa Indonesia dari halaman advisory di atas.
 - [Expertise & interests](https://qashtalani-haramaini.com/expertise.html): research interests, technical skills, exposure, certifications.
